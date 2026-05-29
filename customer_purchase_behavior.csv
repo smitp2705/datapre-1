@@ -1,0 +1,1001 @@
+customer_id,age,gender,income,location,education,marital_status,join_date,num_purchases,total_spend,avg_order_value,last_purchase_days_ago,preferred_category,payment_method,subscription_type,loyalty_points,num_returns,num_complaints,email_opens_last30,app_sessions_last30,churn
+CUST0001,56,Female,33153.74,Urban,Diploma,Single,2024-08-02,22,4104.14,186.55,85,Groceries,UPI,Basic,2553,9,3,23,30,0
+CUST0002,69,Male,48671.83,Urban,Bachelor,Single,2021-08-17,47,8283.0,176.23,167,Beauty,Credit Card,Free,280,0,2,18,49,0
+CUST0003,46,Male,79261.95,Suburban,Master,Divorced,2021-02-21,6,659.66,109.94,72,Sports,Credit Card,Free,2762,0,3,0,59,0
+CUST0004,32,Male,57834.34,Urban,Bachelor,Single,2022-07-18,39,1210.63,31.04,298,Beauty,UPI,Free,4703,7,3,3,0,1
+CUST0005,60,Male,101386.59,Rural,Bachelor,Widowed,2022-05-17,49,7282.44,148.62,9,Home & Garden,Credit Card,Premium,4578,5,3,23,50,0
+CUST0006,25,Male,,Urban,Bachelor,Single,2022-04-03,24,3173.14,132.21,281,Beauty,Credit Card,Premium,1246,7,1,2,15,0
+CUST0007,38,Male,58840.98,Urban,Bachelor,Married,2021-10-13,12,2336.4,194.7,258,Clothing,Net Banking,Free,1772,7,0,9,57,0
+CUST0008,56,Male,48817.67,Urban,Bachelor,Married,2021-07-29,20,2412.23,120.61,275,Groceries,Debit Card,Basic,2164,7,2,,38,0
+CUST0009,36,Male,57670.82,Urban,High School,Divorced,2024-10-17,40,3222.03,80.55,238,Electronics,Debit Card,Free,191,9,2,17,14,0
+CUST0010,40,Female,51950.6,Urban,Bachelor,Married,2024-01-22,9,1020.82,113.42,20,Clothing,Credit Card,Basic,2835,6,1,22,32,0
+CUST0011,28,Female,69162.17,Suburban,High School,Married,2021-06-28,8,1570.14,196.27,233,Clothing,UPI,Premium,2665,6,0,19,22,0
+CUST0012,28,Female,74134.05,Rural,Diploma,Single,2024-04-24,14,2034.83,145.34,221,Clothing,Debit Card,Premium,2563,9,0,5,52,0
+CUST0013,41,Female,39280.21,Urban,Diploma,Single,2023-05-15,1,140.96,140.96,326,Sports,Cash on Delivery,Basic,306,3,1,20,40,1
+CUST0014,53,Female,28375.34,Suburban,Bachelor,Divorced,2021-03-07,24,1519.74,63.32,17,Beauty,UPI,Enterprise,531,8,4,1,33,0
+CUST0015,57,Male,18275.89,Suburban,Master,Single,2021-03-03,,1846.18,153.85,89,Beauty,Credit Card,Enterprise,4217,1,4,9,16,0
+CUST0016,41,Female,65159.83,Suburban,Bachelor,Married,2021-07-11,33,5116.61,155.05,196,Books,Debit Card,Premium,2696,8,0,1,24,0
+CUST0017,20,Female,32932.67,Urban,Master,Married,2022-03-24,33,2544.7,77.11,350,Sports,Debit Card,Basic,4687,9,4,29,55,0
+CUST0018,39,Female,15000.0,Urban,Master,Single,2022-04-22,34,3640.33,107.07,84,Groceries,Debit Card,Free,58,2,4,8,41,0
+CUST0019,19,Male,62771.57,Urban,Diploma,Widowed,2023-11-01,37,2702.06,73.03,87,,Net Banking,Free,1573,1,4,26,5,0
+CUST0020,41,Male,104859.99,Suburban,Bachelor,Married,2024-05-17,2,133.13,66.56,307,Sports,UPI,Free,1140,3,0,,30,1
+CUST0021,61,Male,54878.58,Suburban,Master,Married,2021-02-24,41,1011.11,24.66,338,Sports,Credit Card,Free,1810,4,4,1,4,1
+CUST0022,47,Male,71769.82,Urban,Bachelor,Divorced,2024-02-24,5,356.69,71.34,154,,UPI,Premium,3198,1,2,7,39,0
+CUST0023,55,Female,56636.59,Urban,Diploma,Single,2022-02-12,47,5626.59,119.71,228,Books,Credit Card,Basic,3476,0,0,23,39,0
+CUST0024,19,Female,53022.21,Rural,High School,Single,2024-08-23,48,973.83,20.29,264,Groceries,Net Banking,Enterprise,4494,9,1,16,29,0
+CUST0025,38,Male,73381.53,Suburban,Bachelor,Married,2024-12-07,18,1277.63,70.98,223,Home & Garden,UPI,Free,2562,4,4,16,4,1
+CUST0026,50,Other,49194.51,Rural,Master,Single,2024-01-22,2,357.31,178.66,121,Books,Debit Card,Free,2852,8,3,28,11,1
+CUST0027,29,Female,60347.85,Suburban,Master,Married,2023-05-10,17,2156.56,126.86,173,,Credit Card,Premium,941,4,0,3,6,0
+CUST0028,39,Male,61433.96,Urban,High School,Divorced,2022-03-28,38,4917.78,129.42,4,Home & Garden,Net Banking,Free,4623,9,1,17,44,0
+CUST0029,61,Male,41638.19,Suburban,Diploma,Married,2023-07-09,8,740.84,92.6,342,Home & Garden,Net Banking,Free,1774,8,2,11,12,0
+CUST0030,42,Male,74840.85,Suburban,High School,Single,2024-04-21,11,1559.41,141.76,128,Beauty,Debit Card,Enterprise,1421,9,1,16,48,0
+CUST0031,66,Male,51500.8,Urban,Bachelor,Widowed,2022-07-24,4,216.75,54.19,110,Clothing,Credit Card,Premium,435,5,4,8,3,1
+CUST0032,44,Male,39885.1,Suburban,High School,Married,2021-01-14,2,334.75,167.38,355,Clothing,UPI,Basic,839,2,3,28,49,1
+CUST0033,59,Male,65730.2,Suburban,Bachelor,Married,2021-11-23,10,410.04,41.0,37,Home & Garden,Credit Card,Premium,4001,3,4,18,41,0
+CUST0034,45,Male,37030.64,Urban,Bachelor,Married,2024-11-30,29,4004.33,138.08,71,Home & Garden,Credit Card,Basic,4455,3,1,13,2,0
+CUST0035,33,Male,55563.62,Suburban,Bachelor,Divorced,2023-05-16,3,244.22,81.41,289,Electronics,Credit Card,Premium,4959,0,0,13,11,1
+CUST0036,32,Female,,Suburban,High School,Married,2022-11-28,4,618.21,154.55,31,Clothing,Credit Card,Premium,2681,2,3,29,0,1
+CUST0037,64,Male,76717.91,Rural,High School,Married,2022-07-24,0,0.0,0.0,268,Electronics,Debit Card,Free,1650,2,3,,26,1
+CUST0038,68,Female,,Urban,Bachelor,Divorced,2021-11-15,26,2637.01,101.42,11,Books,Cash on Delivery,Basic,1245,0,1,1,42,0
+CUST0039,61,Male,54499.46,Urban,Master,Single,2022-03-17,27,1363.39,50.5,344,Electronics,UPI,Free,2261,8,4,7,49,1
+CUST0040,69,Other,71355.33,Suburban,PhD,Married,2022-11-21,,3769.58,134.63,328,Sports,Credit Card,Free,915,0,1,,12,1
+CUST0041,20,Male,82804.15,Urban,High School,Divorced,2021-07-29,17,3322.8,195.46,32,Beauty,Debit Card,Enterprise,2639,8,3,26,16,0
+CUST0042,54,Male,,Suburban,Bachelor,Married,2021-07-09,11,1854.69,168.61,57,Books,Debit Card,Basic,3889,0,1,6,7,0
+CUST0043,68,Other,55207.05,Suburban,High School,Married,2023-02-18,12,369.62,30.8,166,Groceries,Credit Card,Premium,4481,1,3,21,31,0
+CUST0044,24,Female,28763.28,Urban,High School,Divorced,2021-07-18,40,3508.85,87.72,188,Clothing,Cash on Delivery,Premium,1326,1,4,28,19,0
+CUST0045,38,Female,,Suburban,Master,Married,2023-01-06,1,186.6,186.6,342,Home & Garden,Debit Card,Enterprise,3358,5,0,15,50,1
+CUST0046,26,Male,48895.51,Suburban,Bachelor,Married,2022-12-06,36,3979.72,110.55,19,Books,Cash on Delivery,Premium,1585,6,0,15,16,0
+CUST0047,56,Male,42809.76,Urban,High School,Divorced,2024-05-21,44,6123.93,139.18,116,Home & Garden,Debit Card,Basic,3368,0,1,16,33,0
+CUST0048,35,Female,51260.57,Rural,High School,Divorced,2022-06-26,15,2764.02,184.27,184,Groceries,UPI,Free,388,2,3,21,34,0
+CUST0049,21,Female,56133.0,Suburban,High School,Married,2021-03-30,47,8332.3,177.28,270,Books,Credit Card,Free,2791,1,0,26,34,0
+CUST0050,42,Female,65593.86,Suburban,Master,Single,2023-07-30,23,2537.54,110.33,33,Clothing,Debit Card,Basic,3332,7,3,6,37,0
+CUST0051,31,Female,53590.02,Suburban,Diploma,Married,2024-01-04,34,3358.4,98.78,10,Books,Credit Card,Free,703,8,4,19,41,0
+CUST0052,67,Male,64730.03,Urban,High School,Married,2021-09-13,21,1704.04,81.14,80,Home & Garden,Net Banking,Basic,2820,1,1,7,23,0
+CUST0053,26,Female,56289.49,Rural,High School,Married,2023-02-15,35,5229.82,149.42,192,Home & Garden,Net Banking,Basic,4959,1,3,7,53,0
+CUST0054,43,Male,15490.67,Suburban,PhD,Married,2021-06-11,10,716.58,71.66,320,Sports,Net Banking,Enterprise,1059,9,1,22,17,0
+CUST0055,19,Male,36213.29,Suburban,Diploma,Married,2024-02-05,45,2924.09,64.98,190,Electronics,UPI,Premium,4174,8,3,10,49,0
+CUST0056,37,Male,52118.25,Rural,Bachelor,Married,2022-08-24,28,2355.5,84.12,68,Books,Net Banking,Basic,1298,3,3,14,45,0
+CUST0057,45,Female,30806.11,Urban,High School,Single,2024-07-11,34,1764.56,51.9,348,Home & Garden,Credit Card,Free,1301,4,4,17,47,1
+CUST0058,64,Male,66998.57,Suburban,High School,Married,2024-06-20,47,6820.71,145.12,125,Beauty,Debit Card,Free,673,8,1,5,38,0
+CUST0059,24,Male,85615.02,Urban,Bachelor,Married,2023-01-11,14,1832.93,130.92,336,Clothing,UPI,Free,2359,5,2,21,32,0
+CUST0060,61,Female,79375.24,Urban,Bachelor,Single,2024-03-28,30,3207.54,106.92,59,Beauty,UPI,Premium,4299,9,3,11,48,0
+CUST0061,25,Male,50731.14,Urban,High School,Single,2022-01-29,41,3700.6,90.26,97,Groceries,UPI,Free,4112,8,3,14,22,0
+CUST0062,64,Female,84814.52,Rural,Bachelor,Married,2024-12-13,40,7345.25,183.63,275,Books,Credit Card,Premium,4571,8,0,27,24,0
+CUST0063,52,Male,57973.35,Rural,High School,Married,2021-05-23,42,1060.18,25.24,149,Sports,Credit Card,Basic,3582,6,1,22,36,0
+CUST0064,31,Female,48258.28,Suburban,Master,Single,2021-04-04,15,2376.59,158.44,278,Clothing,Cash on Delivery,Free,1016,9,2,5,26,0
+CUST0065,34,Female,42731.95,Suburban,Bachelor,Widowed,2024-09-16,9,1641.09,182.34,265,Sports,UPI,Free,209,8,4,17,0,1
+CUST0066,53,Male,48950.61,Suburban,High School,Married,2022-04-12,48,4816.5,100.34,9,Electronics,Credit Card,Basic,498,4,2,23,20,0
+CUST0067,67,Male,47236.46,Rural,Bachelor,Widowed,2022-08-16,31,3692.85,119.12,283,Home & Garden,Net Banking,Basic,428,4,4,,58,0
+CUST0068,57,Male,58408.32,Urban,Bachelor,Married,2021-06-13,1,190.0,190.0,273,Clothing,Cash on Delivery,Premium,3639,7,2,8,48,1
+CUST0069,21,Male,58211.48,Urban,Diploma,Married,2022-04-22,23,1338.83,58.21,301,Groceries,Credit Card,Premium,3151,9,2,7,9,0
+CUST0070,19,Other,55060.92,Urban,Bachelor,Divorced,2021-07-26,22,2499.73,113.62,8,Books,Net Banking,Basic,2105,3,1,13,30,0
+CUST0071,23,Male,63738.76,Suburban,Bachelor,Married,2023-02-18,1,105.45,105.45,208,Electronics,Cash on Delivery,Premium,1553,8,0,18,43,1
+CUST0072,59,Female,78812.93,Suburban,Master,Married,2022-07-24,37,2460.9,66.51,125,Electronics,Cash on Delivery,Basic,3206,6,2,,24,0
+CUST0073,21,Male,73991.08,Urban,Bachelor,Single,2023-07-18,30,5020.4,167.35,123,Sports,Cash on Delivery,Enterprise,2569,6,3,7,19,0
+CUST0074,46,Female,25302.04,Urban,Diploma,Married,2024-07-25,39,7095.2,181.93,33,Electronics,Debit Card,Free,2628,2,3,1,56,0
+CUST0075,35,Female,15000.0,Suburban,Bachelor,Single,2023-01-18,25,4018.7,160.75,1,Clothing,Debit Card,Premium,1876,3,3,24,1,0
+CUST0076,43,Female,73686.4,Urban,Bachelor,Single,2021-11-30,28,1544.61,55.16,204,Sports,Credit Card,Free,4994,6,0,3,54,1
+CUST0077,61,Male,27662.43,Suburban,High School,Single,2023-01-29,2,71.23,35.62,6,Electronics,Credit Card,Free,1067,4,2,5,47,0
+CUST0078,51,Male,50504.69,Rural,Bachelor,Single,2022-12-29,13,1676.74,128.98,297,Books,Debit Card,Free,1506,2,4,2,14,1
+CUST0079,27,Male,31597.74,Urban,Master,Widowed,2022-03-06,24,726.65,30.28,5,Groceries,Debit Card,Basic,3013,0,4,2,27,0
+CUST0080,53,Female,18960.39,Urban,Master,Single,2024-10-04,47,6632.11,141.11,80,Books,Credit Card,Free,1667,6,1,18,12,0
+CUST0081,31,Female,65829.25,Suburban,High School,Married,2022-07-01,0,0.0,0.0,274,Beauty,Debit Card,Free,4588,5,0,10,49,1
+CUST0082,48,Other,70183.1,Suburban,High School,Divorced,2024-12-08,2,278.6,139.3,177,Clothing,Credit Card,Enterprise,4700,9,2,28,59,0
+CUST0083,65,Male,43469.79,Suburban,Master,Married,2024-10-31,25,3155.77,126.23,338,Groceries,Net Banking,Premium,4066,6,3,9,51,0
+CUST0084,32,Female,15000.0,Rural,Diploma,Single,2024-08-20,17,1633.47,96.09,321,Groceries,Credit Card,Premium,947,1,0,11,53,0
+CUST0085,25,Female,44075.11,Urban,High School,Married,2021-05-27,,449.26,56.16,339,Sports,UPI,Premium,4389,3,0,13,13,0
+CUST0086,31,Male,62836.08,Suburban,Bachelor,Married,2024-06-01,37,2775.98,75.03,136,Home & Garden,Debit Card,Enterprise,1171,1,2,29,49,0
+CUST0087,40,Male,25421.77,Suburban,Bachelor,Married,2024-07-24,22,2517.02,114.41,25,Sports,Credit Card,Basic,171,7,1,29,1,0
+CUST0088,57,Female,58667.2,Rural,PhD,Married,2021-12-17,20,2746.73,137.34,325,Clothing,Cash on Delivery,Free,4626,6,1,27,33,0
+CUST0089,38,Female,54693.8,Urban,High School,Widowed,2023-12-30,0,0.0,0.0,183,Clothing,Debit Card,Premium,1143,0,1,17,34,0
+CUST0090,33,Female,66585.83,Suburban,High School,Married,2022-05-17,,3161.81,158.09,168,Sports,Debit Card,Premium,1859,1,3,,36,0
+CUST0091,62,Male,,Suburban,Master,Single,2021-12-01,26,5072.18,195.08,338,Home & Garden,Credit Card,Basic,2188,1,3,8,24,0
+CUST0092,35,Female,35538.62,Urban,High School,Married,2023-08-05,,2929.51,71.45,178,Books,Debit Card,Basic,2493,3,2,14,47,0
+CUST0093,64,Male,78931.43,Urban,Bachelor,Single,2023-02-17,5,164.0,32.8,95,Sports,Credit Card,Basic,3577,2,1,23,53,0
+CUST0094,41,Male,51829.41,Rural,Bachelor,Divorced,2022-07-07,43,3535.38,82.22,33,Clothing,Debit Card,Enterprise,188,0,2,,14,0
+CUST0095,43,Male,54453.91,Urban,Bachelor,Single,2024-08-03,35,5382.76,153.79,111,Home & Garden,Debit Card,Free,4076,1,1,2,11,0
+CUST0096,42,Female,36334.64,Urban,Bachelor,Single,2024-11-10,27,2669.22,98.86,146,Clothing,Net Banking,Enterprise,157,8,0,22,8,0
+CUST0097,62,Female,46134.35,Urban,Bachelor,Divorced,2024-02-15,44,7356.88,167.2,231,Home & Garden,UPI,Enterprise,2717,0,4,10,57,0
+CUST0098,58,Female,37303.95,Rural,High School,Married,2022-03-26,16,1902.06,118.88,272,Home & Garden,Credit Card,Basic,1970,8,4,9,30,0
+CUST0099,46,Male,51541.08,Suburban,Bachelor,Married,2024-11-03,39,7307.14,187.36,336,Sports,Credit Card,Basic,245,6,1,17,13,0
+CUST0100,32,Female,89234.17,Suburban,Master,Married,2022-10-27,2,381.23,190.62,38,Sports,Debit Card,Free,2903,1,2,3,28,1
+CUST0101,62,Male,27561.98,Urban,Master,Divorced,2021-04-25,11,357.22,32.47,135,Sports,Credit Card,Free,2795,1,3,27,52,0
+CUST0102,18,Female,22728.77,Suburban,High School,Single,2022-04-15,38,3881.87,102.15,334,Home & Garden,Credit Card,Free,3824,4,1,12,47,0
+CUST0103,42,Male,84423.41,Suburban,High School,Divorced,2021-03-07,11,1427.18,129.74,235,Home & Garden,Net Banking,Premium,2377,4,1,29,42,0
+CUST0104,24,Male,50813.53,Suburban,Bachelor,Single,2022-10-09,1,66.06,66.06,319,Clothing,Credit Card,Basic,849,3,3,28,37,1
+CUST0105,26,Male,41618.55,Rural,Bachelor,Married,2023-04-02,45,4197.32,93.27,345,Groceries,Net Banking,Free,1810,9,1,5,41,0
+CUST0106,41,Male,75798.09,Urban,Bachelor,Divorced,2022-07-03,21,2981.64,141.98,160,Sports,Credit Card,Free,3986,9,0,26,59,0
+CUST0107,18,Female,42887.69,Suburban,Master,Single,2021-05-16,22,1337.87,60.81,38,,Cash on Delivery,Enterprise,2126,2,3,20,7,0
+CUST0108,61,Female,91520.19,Urban,High School,Married,2022-03-09,29,3722.34,128.36,150,Clothing,UPI,Free,4264,3,0,12,47,0
+CUST0109,25,Male,68558.52,Suburban,High School,Single,2024-03-07,4,582.16,145.54,308,Clothing,UPI,Enterprise,3030,9,4,24,2,1
+CUST0110,41,Female,45241.77,Urban,Bachelor,Married,2022-10-07,8,290.31,36.29,29,Electronics,Credit Card,Free,2307,3,3,25,1,0
+CUST0111,28,Male,98146.16,Urban,Master,Married,2022-03-12,20,2191.11,109.56,144,Sports,Net Banking,Basic,3076,1,3,19,15,0
+CUST0112,68,Female,42885.7,Urban,High School,Married,2024-09-04,10,673.54,67.35,76,Books,Net Banking,Free,2344,4,2,4,18,0
+CUST0113,34,Female,69841.91,Suburban,Bachelor,Single,2023-10-20,4,601.56,150.39,145,Clothing,UPI,Basic,619,4,2,,29,0
+CUST0114,25,Female,60985.85,Urban,Bachelor,Single,2023-03-22,34,1840.08,54.12,229,Electronics,Debit Card,Basic,2902,4,3,13,40,0
+CUST0115,52,Male,81034.83,Suburban,PhD,Single,2024-08-09,26,4695.67,180.6,64,Beauty,UPI,Free,2407,9,4,12,15,0
+CUST0116,52,Female,86230.22,Urban,PhD,Single,2023-07-29,48,4683.33,97.57,347,Beauty,Credit Card,Basic,4452,0,1,13,30,0
+CUST0117,50,Female,55640.08,Urban,Bachelor,Married,2021-10-20,1,55.64,55.64,345,Books,UPI,Basic,3004,5,2,7,53,1
+CUST0118,22,Male,39931.64,Suburban,High School,Divorced,2022-06-27,23,2273.41,98.84,269,,Net Banking,Basic,3914,1,4,15,57,0
+CUST0119,59,Male,64199.44,Urban,Bachelor,Married,2021-10-13,30,2807.22,93.57,328,Home & Garden,Debit Card,Premium,2486,6,4,12,27,0
+CUST0120,56,Female,41445.69,Urban,High School,Married,2022-05-21,32,3110.57,97.21,184,Electronics,Credit Card,Free,3402,3,2,23,3,0
+CUST0121,58,Female,95267.74,Suburban,Master,Widowed,2024-02-24,38,4765.24,125.4,261,Home & Garden,Debit Card,Basic,3596,4,1,14,9,0
+CUST0122,45,Female,57730.71,Urban,Master,Married,2024-01-09,29,3300.53,113.81,268,Beauty,UPI,Enterprise,1677,4,2,18,50,0
+CUST0123,24,Female,47693.57,Urban,Master,Divorced,2022-06-23,45,2113.19,46.96,169,Beauty,Credit Card,Premium,4039,4,4,,44,0
+CUST0124,26,Female,58693.61,Urban,Master,Married,2024-04-12,36,1144.95,31.8,259,Groceries,Credit Card,Enterprise,1304,1,0,21,17,0
+CUST0125,25,Male,28057.47,Rural,Bachelor,Single,2023-05-28,27,4084.96,151.29,227,Groceries,Credit Card,Free,4093,4,2,1,46,1
+CUST0126,29,Male,35567.72,Suburban,High School,Single,2024-04-10,30,3622.47,120.75,33,Books,Net Banking,Premium,1963,2,4,17,31,0
+CUST0127,51,Male,79008.28,Suburban,Master,Married,2023-03-29,10,846.2,84.62,214,,Credit Card,Basic,3307,3,2,18,29,0
+CUST0128,50,Female,41862.11,Suburban,Bachelor,Single,2023-01-12,22,3641.1,165.5,50,Groceries,UPI,Free,1361,1,4,7,35,0
+CUST0129,65,Male,34061.78,Urban,Master,Single,2022-03-26,1,89.85,89.85,210,Books,Debit Card,Premium,4294,3,1,,8,1
+CUST0130,40,Female,,Urban,Bachelor,Married,2021-10-11,39,6367.67,163.27,29,Clothing,Net Banking,Basic,1787,8,4,22,35,0
+CUST0131,41,Female,78714.08,Suburban,High School,Married,2023-11-10,40,3001.44,75.04,39,Groceries,Cash on Delivery,Free,1073,7,3,25,28,0
+CUST0132,54,Female,69379.07,Urban,Diploma,Married,2023-10-08,26,860.92,33.11,347,Clothing,Credit Card,Free,1165,2,0,13,15,0
+CUST0133,52,Male,74920.95,Urban,High School,Single,2021-07-06,34,6387.75,187.88,100,Clothing,Debit Card,Premium,3599,0,4,25,27,0
+CUST0134,61,Female,39864.1,Urban,Diploma,Married,2021-04-07,1,91.02,91.02,173,Sports,Net Banking,Free,2717,0,2,,20,0
+CUST0135,57,Male,26563.79,Urban,Diploma,Married,2021-08-13,38,6182.02,162.68,17,Clothing,Credit Card,Free,3153,5,2,28,46,0
+CUST0136,39,Female,85026.67,Rural,Master,Widowed,2021-11-10,36,2528.85,70.25,56,Clothing,Credit Card,Basic,4126,2,4,7,55,0
+CUST0137,44,Male,48546.4,Urban,Master,Married,2024-07-09,20,2726.91,136.35,226,Groceries,Net Banking,Free,3055,3,3,16,1,1
+CUST0138,52,Male,49983.34,Suburban,Bachelor,Divorced,2021-11-24,4,708.78,177.2,46,Clothing,Cash on Delivery,Enterprise,659,0,4,22,59,0
+CUST0139,18,Female,81563.88,Urban,PhD,Married,2024-10-25,44,1209.82,27.5,67,Home & Garden,UPI,Basic,4642,7,1,22,58,0
+CUST0140,52,Male,66124.6,Rural,Bachelor,Married,2023-05-15,20,3390.29,169.51,197,Books,Credit Card,Basic,2582,0,3,23,45,0
+CUST0141,54,Male,64117.76,Urban,Bachelor,Single,2024-05-06,28,3439.52,122.84,142,Groceries,Debit Card,Enterprise,1129,4,4,15,34,0
+CUST0142,64,Female,98300.05,Urban,Bachelor,Married,2021-05-11,19,2457.55,129.34,323,Books,Credit Card,Basic,2274,5,0,9,53,0
+CUST0143,31,Female,42129.64,Suburban,Bachelor,Married,2023-02-28,37,4224.23,114.17,23,Electronics,Net Banking,Free,4466,1,3,20,27,0
+CUST0144,20,Female,73556.8,Suburban,Bachelor,Married,2023-02-21,19,3370.7,177.41,94,Groceries,Net Banking,Premium,1468,6,4,9,54,0
+CUST0145,18,Female,56140.26,Urban,Bachelor,Married,2024-05-05,49,1363.08,27.82,242,Clothing,Net Banking,Basic,2102,6,0,24,35,0
+CUST0146,22,Female,60371.85,Urban,Bachelor,Married,2023-08-17,24,1607.64,66.98,237,Home & Garden,Credit Card,Free,3266,0,4,24,30,1
+CUST0147,43,Male,85569.37,Urban,PhD,Single,2023-12-20,1,177.64,177.64,54,Books,UPI,Premium,2471,3,1,23,32,0
+CUST0148,31,Male,65156.72,Urban,High School,Married,2022-05-30,,4818.09,155.42,138,Groceries,Credit Card,Premium,1151,3,2,5,22,0
+CUST0149,56,Male,65765.92,Urban,Diploma,Single,2024-02-08,25,579.4,23.18,333,Home & Garden,Debit Card,Premium,92,4,4,21,59,0
+CUST0150,44,Female,76450.15,Urban,Master,Divorced,2021-01-24,5,565.31,113.06,272,Books,Net Banking,Enterprise,2566,0,3,16,40,0
+CUST0151,26,Female,47700.95,Urban,Master,Single,2024-10-25,40,4612.92,115.32,41,Electronics,Credit Card,Premium,1281,0,4,28,16,0
+CUST0152,32,Male,38215.81,Urban,Bachelor,Single,2021-08-23,2,184.32,92.16,98,Beauty,UPI,Premium,2900,6,4,15,45,0
+CUST0153,32,Male,34103.82,Suburban,Master,Married,2024-10-28,32,2352.99,73.53,183,Electronics,UPI,Premium,2799,8,4,14,48,0
+CUST0154,43,Female,15672.87,Rural,High School,Married,2024-01-05,0,0.0,0.0,128,Beauty,Cash on Delivery,Free,3177,0,4,21,0,1
+CUST0155,59,Male,96124.14,Suburban,Master,Married,2022-07-01,4,229.61,57.4,229,Sports,Net Banking,Free,4511,1,3,13,41,1
+CUST0156,30,Female,32935.83,Urban,High School,Single,2024-08-05,12,1965.73,163.81,317,Beauty,Net Banking,Premium,2604,5,3,3,22,1
+CUST0157,68,Female,50574.93,Urban,PhD,Married,2022-11-28,18,2961.84,164.55,86,Sports,Debit Card,Basic,3881,5,4,3,47,0
+CUST0158,49,Female,49463.73,Rural,Diploma,Single,2021-08-17,11,1042.22,94.75,256,Groceries,Credit Card,Free,2413,1,2,29,26,0
+CUST0159,56,Male,61148.13,Urban,Bachelor,Divorced,2022-08-25,47,3338.82,71.04,209,Sports,Debit Card,Free,1544,8,4,1,24,1
+CUST0160,66,Female,71314.74,Urban,High School,Divorced,2023-06-10,24,1706.35,71.1,215,Home & Garden,Debit Card,Free,3530,3,3,28,31,1
+CUST0161,69,Female,72209.47,Suburban,Master,Married,2021-11-20,34,3631.62,106.81,100,Sports,UPI,Basic,2646,6,1,10,18,0
+CUST0162,49,Female,43338.45,Suburban,Bachelor,Single,2023-07-19,11,1644.77,149.52,49,Home & Garden,UPI,Premium,4784,5,4,29,23,0
+CUST0163,21,Female,51657.57,Suburban,PhD,Married,2021-01-07,29,2453.29,84.6,201,Books,Debit Card,Enterprise,2058,2,4,3,56,1
+CUST0164,47,Female,60651.6,Urban,High School,Single,2022-06-24,4,519.23,129.81,258,Books,Credit Card,Premium,4514,7,4,20,2,1
+CUST0165,54,Female,50026.18,Urban,High School,Married,2023-10-23,33,2931.96,88.85,178,Beauty,Credit Card,Premium,1145,6,4,28,59,0
+CUST0166,40,Male,87146.91,Rural,Diploma,Single,2022-01-01,21,1571.1,74.81,245,Beauty,UPI,Basic,910,8,0,27,11,0
+CUST0167,56,Female,64819.5,Urban,Master,Divorced,2023-11-06,38,930.04,24.47,123,Beauty,UPI,Free,3306,2,4,20,34,0
+CUST0168,62,Female,69697.56,Suburban,Master,Single,2021-08-06,12,248.45,20.7,342,,UPI,Free,1566,0,3,,14,1
+CUST0169,32,Male,,Suburban,Bachelor,Married,2024-07-04,46,2801.28,60.9,171,Beauty,Debit Card,Basic,2395,1,3,20,16,0
+CUST0170,60,Female,78469.48,Suburban,Master,Married,2022-09-04,2,186.31,93.16,333,Sports,Credit Card,Free,3005,0,0,3,49,1
+CUST0171,46,Female,58620.43,Urban,Bachelor,Married,2024-08-01,,3291.31,173.23,136,Sports,Net Banking,Basic,4507,4,4,0,31,0
+CUST0172,53,Female,29063.36,Urban,Bachelor,Single,2023-11-06,,4911.81,163.73,59,Clothing,Net Banking,Basic,4248,9,2,29,6,0
+CUST0173,30,Male,,Suburban,Master,Widowed,2024-06-01,4,272.36,68.09,193,Clothing,Debit Card,Basic,91,1,4,25,18,0
+CUST0174,49,Male,41972.86,Rural,Bachelor,Married,2022-02-12,23,1472.4,64.02,268,Sports,UPI,Enterprise,3992,2,3,23,6,0
+CUST0175,24,Other,44427.67,Rural,Bachelor,Married,2021-11-10,39,2375.8,60.92,260,Books,Debit Card,Basic,330,7,1,18,4,0
+CUST0176,68,Female,66727.28,Urban,Bachelor,Single,2023-02-05,32,2594.01,81.06,95,Home & Garden,UPI,Free,954,9,1,1,57,0
+CUST0177,39,Male,79765.66,Urban,Master,Married,2021-11-27,,767.73,109.68,125,Groceries,Net Banking,Basic,3780,4,2,8,39,0
+CUST0178,45,Female,55425.43,Rural,High School,Married,2024-01-10,,2276.08,98.96,41,Electronics,UPI,Basic,2601,3,4,22,20,0
+CUST0179,19,Female,61176.66,Suburban,Master,Single,2023-12-23,49,2905.17,59.29,254,Clothing,Debit Card,Free,2977,4,0,24,47,0
+CUST0180,59,Female,89044.3,Rural,High School,Single,2021-01-02,19,826.14,43.48,7,Sports,Debit Card,Free,4289,9,4,12,47,0
+CUST0181,62,Female,59815.06,Urban,Bachelor,Divorced,2024-05-11,15,333.96,22.26,216,,UPI,Basic,529,5,2,17,50,0
+CUST0182,23,Male,107033.66,Suburban,Master,Single,2022-10-26,49,2337.96,47.71,69,Clothing,UPI,Enterprise,2892,6,2,15,56,0
+CUST0183,45,Male,66310.19,Suburban,High School,Single,2023-09-28,11,1616.61,146.96,69,Groceries,UPI,Basic,1266,8,2,15,46,0
+CUST0184,45,Male,19784.74,Suburban,High School,Married,2021-02-09,12,766.26,63.86,81,Home & Garden,UPI,Enterprise,1473,0,1,24,6,0
+CUST0185,61,Female,70066.83,Urban,High School,Married,2021-08-18,44,4591.33,104.35,30,Sports,Credit Card,Premium,4734,3,4,9,36,0
+CUST0186,61,Male,62623.17,Urban,Bachelor,Single,2023-01-14,41,5183.8,126.43,73,Groceries,Cash on Delivery,Free,1597,8,4,,22,0
+CUST0187,37,Male,80795.06,Suburban,Master,Married,2022-09-22,38,6825.99,179.63,262,Books,Net Banking,Premium,2525,4,0,10,10,0
+CUST0188,47,Male,68463.63,Urban,High School,Single,2022-05-06,24,4319.85,179.99,89,Clothing,Debit Card,Basic,4793,7,2,24,9,0
+CUST0189,28,Female,52230.88,Urban,Master,Single,2021-04-29,45,6940.44,154.23,208,Sports,UPI,Free,3761,0,2,25,56,0
+CUST0190,45,Female,30514.04,Rural,Bachelor,Single,2022-05-09,31,816.18,26.33,213,Electronics,Credit Card,Basic,2742,3,3,28,20,0
+CUST0191,42,Male,50819.53,Urban,Bachelor,Divorced,2024-03-07,23,2840.79,123.51,322,Books,Credit Card,Premium,4635,8,3,25,54,0
+CUST0192,56,Male,37989.59,Suburban,Diploma,Single,2021-06-11,47,7594.5,161.59,266,Books,Credit Card,Free,4425,0,1,3,58,1
+CUST0193,50,Female,43389.53,Urban,Bachelor,Single,2021-06-25,46,1063.15,23.11,293,Beauty,UPI,Enterprise,469,0,4,9,40,0
+CUST0194,18,Male,66771.57,Suburban,Bachelor,Married,2023-09-23,43,5114.56,118.94,207,Home & Garden,Net Banking,Premium,3830,3,0,2,32,0
+CUST0195,44,Male,88398.09,Rural,High School,Divorced,2021-05-22,8,1395.18,174.4,333,Books,UPI,Enterprise,533,2,0,5,19,0
+CUST0196,69,Male,62893.43,Urban,High School,Single,2023-12-27,39,4108.2,105.34,77,Clothing,Debit Card,Free,4562,6,2,2,32,0
+CUST0197,30,Male,31082.34,Urban,Bachelor,Married,2021-09-15,49,1016.22,20.74,288,Home & Garden,Debit Card,Enterprise,4055,2,0,26,39,0
+CUST0198,58,Male,,Urban,High School,Single,2021-09-20,22,483.61,21.98,47,Sports,Credit Card,Free,3679,0,2,8,34,0
+CUST0199,20,Female,78932.63,Urban,Bachelor,Married,2024-09-13,49,4654.73,94.99,110,Beauty,Credit Card,Free,4087,9,4,2,33,0
+CUST0200,56,Male,42804.34,Suburban,Bachelor,Married,2023-09-01,12,574.82,47.9,200,Groceries,Net Banking,Premium,761,1,0,17,35,0
+CUST0201,23,Female,52319.66,Rural,Bachelor,Married,2024-01-31,31,4327.63,139.6,210,Home & Garden,Cash on Delivery,Premium,890,9,2,7,26,0
+CUST0202,25,Male,55293.76,Urban,High School,Single,2021-12-05,49,7231.61,147.58,154,Electronics,Debit Card,Basic,2355,3,4,21,18,0
+CUST0203,44,Female,39302.03,Urban,Bachelor,Single,2022-06-27,14,728.26,52.02,10,Clothing,UPI,Basic,1955,0,4,7,42,0
+CUST0204,26,Female,67965.61,Urban,Master,Single,2023-12-17,35,6297.76,179.94,353,Electronics,Cash on Delivery,Free,2971,0,2,14,4,1
+CUST0205,54,Male,52581.04,Suburban,Diploma,Married,2024-05-27,48,4778.08,99.54,157,Home & Garden,Credit Card,Basic,1672,7,2,12,28,0
+CUST0206,50,Female,63390.65,Urban,High School,Single,2023-05-17,4,182.85,45.71,261,Beauty,Net Banking,Basic,2836,6,1,6,55,1
+CUST0207,68,Male,37250.16,Suburban,PhD,Married,2022-03-10,21,3308.87,157.57,77,Groceries,UPI,Basic,4927,7,4,18,9,0
+CUST0208,59,Other,46250.83,Suburban,Bachelor,Widowed,2024-01-10,15,2432.93,162.2,257,Groceries,UPI,Basic,4939,3,2,7,55,0
+CUST0209,61,Male,69447.63,Suburban,Bachelor,Widowed,2024-11-13,40,5402.93,135.07,131,Electronics,Credit Card,Enterprise,3644,5,4,9,58,0
+CUST0210,41,Male,47543.34,Urban,Bachelor,Divorced,2022-02-16,9,1562.61,173.62,67,Sports,UPI,Basic,2297,2,0,16,54,0
+CUST0211,32,Male,89539.28,Suburban,High School,Married,2024-12-31,23,3512.72,152.73,228,,Net Banking,Premium,4061,7,3,0,39,1
+CUST0212,49,Other,47007.28,Urban,High School,Married,2022-10-01,17,3039.55,178.8,163,Beauty,Credit Card,Enterprise,3166,3,3,12,12,0
+CUST0213,49,Female,59493.69,Urban,Bachelor,Single,2023-03-29,48,4708.79,98.1,15,Groceries,Debit Card,Basic,1319,2,2,,28,0
+CUST0214,41,Female,73651.82,Rural,Bachelor,Married,2024-10-07,17,2627.65,154.57,232,Electronics,Credit Card,Free,183,3,2,25,4,1
+CUST0215,58,Male,26632.69,Suburban,Diploma,Married,2024-08-23,6,1199.73,199.96,195,Electronics,Net Banking,Free,1283,5,4,12,57,0
+CUST0216,69,Female,19783.82,Urban,Bachelor,Married,2023-02-04,3,451.46,150.49,349,Electronics,Debit Card,Premium,2846,6,2,23,57,1
+CUST0217,66,Male,24486.87,Urban,High School,Married,2023-06-17,25,1013.83,40.55,30,Home & Garden,Net Banking,Free,2233,6,4,15,58,0
+CUST0218,66,Female,80251.68,Urban,Master,Single,2023-11-26,4,453.19,113.3,359,Beauty,Debit Card,Basic,4088,3,2,28,11,1
+CUST0219,69,Male,43962.84,Urban,Bachelor,Single,2023-07-14,15,1885.84,125.72,338,Sports,Credit Card,Free,1432,7,4,8,58,1
+CUST0220,29,Male,106163.99,Urban,Bachelor,Divorced,2021-09-05,34,1746.17,51.36,331,Sports,Credit Card,Free,3140,6,2,9,12,0
+CUST0221,56,Male,43715.05,Urban,Master,Single,2022-05-23,25,4833.01,193.32,316,Home & Garden,Credit Card,Basic,1796,1,1,5,21,0
+CUST0222,19,Male,58691.03,Urban,Diploma,Married,2022-04-06,,877.27,51.6,296,Clothing,Credit Card,Enterprise,4722,7,4,,39,1
+CUST0223,20,Female,85842.2,Suburban,Master,Divorced,2021-05-12,28,1454.89,51.96,330,Home & Garden,UPI,Basic,2055,8,1,1,14,0
+CUST0224,66,Male,95121.86,Suburban,Master,Married,2022-11-24,22,4064.06,184.73,220,Beauty,Credit Card,Enterprise,3336,4,1,,12,0
+CUST0225,54,Female,96230.07,Suburban,Master,Married,2021-02-13,13,1348.58,103.74,147,Electronics,Debit Card,Enterprise,782,3,1,8,0,0
+CUST0226,66,Male,79167.32,Urban,Diploma,Single,2024-04-19,14,439.23,31.37,259,Home & Garden,Debit Card,Free,1507,3,1,5,53,0
+CUST0227,34,Female,75481.25,Rural,Bachelor,Single,2024-02-09,48,6128.34,127.67,292,Electronics,UPI,Free,4870,3,0,7,37,0
+CUST0228,66,Male,66850.54,Suburban,High School,Divorced,2022-04-17,32,4106.52,128.33,299,Beauty,UPI,Premium,3854,5,3,8,42,0
+CUST0229,19,Male,70567.22,Suburban,Bachelor,Married,2024-04-20,24,758.64,31.61,143,Books,UPI,Premium,676,3,0,8,44,0
+CUST0230,19,Female,43976.29,Suburban,High School,Married,2022-03-28,20,3901.08,195.05,235,Beauty,Cash on Delivery,Basic,1830,6,2,7,52,0
+CUST0231,45,Male,38636.02,Rural,Master,Single,2021-01-15,16,1886.81,117.93,115,Groceries,Credit Card,Enterprise,4090,6,2,11,51,0
+CUST0232,40,Male,54932.51,Suburban,Bachelor,Single,2021-05-26,22,2656.79,120.76,90,Electronics,Debit Card,Free,4306,4,3,25,0,0
+CUST0233,54,Female,51596.31,Urban,Bachelor,Widowed,2024-12-20,42,4772.07,113.62,208,Sports,Debit Card,Free,1360,4,3,7,10,1
+CUST0234,49,Female,45935.44,Suburban,High School,Married,2024-07-16,16,2078.91,129.93,164,Home & Garden,Debit Card,Basic,4585,9,3,2,57,0
+CUST0235,50,Male,68927.75,Suburban,Master,Married,2021-05-01,13,878.46,67.57,84,Books,UPI,Basic,2686,7,1,12,42,0
+CUST0236,18,Male,74106.1,Suburban,Bachelor,Single,2022-04-14,,2007.7,71.7,77,Beauty,Debit Card,Free,190,6,0,,39,0
+CUST0237,36,Female,56768.14,Suburban,Master,Married,2021-05-19,19,2128.78,112.04,161,Electronics,Debit Card,Free,842,6,2,1,21,0
+CUST0238,19,Male,84550.6,Urban,Bachelor,Divorced,2021-03-06,29,4790.9,165.2,5,Books,Debit Card,Free,334,5,0,16,34,0
+CUST0239,61,Male,32166.22,Urban,Bachelor,Married,2022-11-08,18,521.56,28.98,78,Clothing,Cash on Delivery,Basic,1110,6,0,15,59,0
+CUST0240,43,Male,51126.81,Rural,High School,Single,2021-05-26,38,4887.28,128.61,91,Groceries,Cash on Delivery,Premium,578,6,0,3,50,0
+CUST0241,49,Female,40663.55,Suburban,High School,Married,2023-11-19,12,1982.64,165.22,87,Clothing,Debit Card,Premium,61,9,3,17,43,0
+CUST0242,23,Female,17669.27,Suburban,Master,Married,2022-05-03,17,820.17,48.25,270,,Credit Card,Basic,386,1,3,13,5,0
+CUST0243,49,Male,53346.39,Urban,Diploma,Married,2022-07-25,22,499.49,22.7,104,Clothing,Net Banking,Basic,1169,9,2,29,27,0
+CUST0244,21,Male,52565.05,Urban,Bachelor,Divorced,2024-10-02,45,3432.98,76.29,339,,Cash on Delivery,Basic,2200,1,2,1,30,0
+CUST0245,28,Male,85268.99,Rural,High School,Married,2023-09-22,32,4027.71,125.87,175,Groceries,Credit Card,Free,4714,9,2,12,54,0
+CUST0246,34,Female,67616.23,Suburban,Bachelor,Divorced,2022-03-15,38,1705.86,44.89,54,Groceries,Debit Card,Free,1683,6,0,26,7,0
+CUST0247,55,Male,34516.26,Suburban,Master,Married,2024-01-10,39,3771.38,96.7,211,Groceries,Cash on Delivery,Free,486,9,3,26,4,1
+CUST0248,41,Male,92081.85,Urban,Master,Single,2021-09-28,17,2030.1,119.42,95,Books,UPI,Premium,3732,6,1,,41,0
+CUST0249,22,Female,79420.67,Suburban,High School,Single,2024-03-15,8,1022.39,127.8,223,Groceries,Credit Card,Enterprise,540,6,0,19,53,0
+CUST0250,69,Male,66641.95,Urban,High School,Single,2024-03-26,32,2220.61,69.39,9,Clothing,UPI,Basic,2060,4,4,16,47,0
+CUST0251,51,Female,50470.32,Suburban,Master,Divorced,2023-08-27,31,2852.17,92.01,53,Sports,Cash on Delivery,Premium,4246,0,0,14,43,0
+CUST0252,23,Male,35811.22,Urban,Bachelor,Married,2022-05-13,16,2561.62,160.1,77,Sports,Net Banking,Free,1238,1,3,24,16,0
+CUST0253,39,Male,47555.86,Urban,Bachelor,Married,2023-08-27,18,3409.54,189.42,206,Groceries,UPI,Basic,990,8,4,29,37,0
+CUST0254,28,Male,76774.97,Suburban,High School,Single,2023-04-14,26,4553.6,175.14,316,Books,UPI,Premium,4467,7,0,19,8,0
+CUST0255,65,Female,92691.73,Rural,Bachelor,Single,2022-01-25,5,607.86,121.57,302,Home & Garden,Credit Card,Basic,2299,7,3,4,9,1
+CUST0256,33,Female,85864.87,Urban,PhD,Married,2021-07-13,34,3190.99,93.85,310,Electronics,Net Banking,Free,3907,9,3,6,19,1
+CUST0257,50,Female,45223.01,Suburban,Diploma,Married,2021-07-18,36,2877.56,79.93,330,Beauty,Credit Card,Premium,4288,0,1,17,13,0
+CUST0258,26,Male,32607.65,Urban,Bachelor,Single,2024-09-11,33,1402.24,42.49,112,Books,Cash on Delivery,Premium,1080,5,0,23,13,0
+CUST0259,23,Female,57817.72,Urban,Bachelor,Married,2023-06-02,19,744.41,39.18,351,Home & Garden,Debit Card,Premium,197,8,3,10,25,0
+CUST0260,33,Male,19631.21,Urban,High School,Single,2022-12-27,24,3453.7,143.9,165,Beauty,Net Banking,Premium,2194,7,2,17,28,0
+CUST0261,46,Male,61463.35,Urban,Bachelor,Single,2023-05-18,3,200.29,66.76,279,Home & Garden,Credit Card,Enterprise,1598,2,3,26,48,1
+CUST0262,20,Female,52047.95,Suburban,Bachelor,Married,2023-04-22,9,592.55,65.84,27,Home & Garden,Debit Card,Free,1600,3,1,25,26,0
+CUST0263,37,Male,45679.27,Urban,Bachelor,Single,2023-08-15,9,1797.08,199.68,70,Sports,Credit Card,Free,3692,2,3,,24,0
+CUST0264,53,Male,,Urban,Bachelor,Widowed,2021-04-21,23,1238.01,53.83,218,Electronics,UPI,Free,3865,5,0,12,15,0
+CUST0265,36,Male,65272.0,Rural,High School,Single,2024-10-11,20,933.02,46.65,189,Home & Garden,Net Banking,Free,683,8,0,,35,0
+CUST0266,43,Male,44345.98,Urban,High School,Single,2024-08-31,10,377.63,37.76,333,Groceries,UPI,Basic,3083,7,4,17,33,0
+CUST0267,20,Male,31601.66,Suburban,Bachelor,Single,2024-08-16,26,3233.49,124.36,306,Beauty,Debit Card,Basic,3989,9,0,1,15,0
+CUST0268,36,Female,15000.0,Urban,High School,Married,2021-07-21,15,1995.23,133.02,124,Books,Credit Card,Basic,332,3,4,19,32,0
+CUST0269,37,Male,54449.7,Suburban,High School,Married,2021-05-05,25,2143.53,85.74,19,Sports,Cash on Delivery,Free,1771,1,2,3,2,0
+CUST0270,49,Female,90445.03,Urban,Diploma,Married,2023-04-05,29,3374.86,116.37,257,Beauty,UPI,Enterprise,4200,7,1,12,22,0
+CUST0271,24,Female,88225.18,Urban,Bachelor,Single,2022-11-26,48,7771.77,161.91,296,Groceries,UPI,Free,2721,7,2,23,10,0
+CUST0272,69,Male,45858.07,Urban,Bachelor,Single,2021-08-12,15,2508.88,167.26,22,Groceries,Net Banking,Free,806,5,4,28,47,0
+CUST0273,58,Male,42955.76,Urban,PhD,Married,2022-05-25,6,1154.55,192.42,40,Home & Garden,UPI,Premium,1064,7,3,15,57,0
+CUST0274,50,Male,64375.49,Urban,Diploma,Divorced,2022-01-28,15,2525.52,168.37,38,Groceries,Debit Card,Premium,888,8,3,5,17,0
+CUST0275,57,Female,35032.29,Suburban,Bachelor,Divorced,2022-01-25,34,4136.83,121.67,48,Electronics,UPI,Basic,2923,0,2,25,46,0
+CUST0276,56,Male,61035.84,Rural,Master,Single,2024-01-04,15,785.07,52.34,183,Groceries,UPI,Free,320,8,3,7,40,0
+CUST0277,35,Female,70321.61,Suburban,Bachelor,Married,2023-07-08,39,1480.34,37.96,75,Home & Garden,Net Banking,Basic,3957,1,4,15,43,0
+CUST0278,57,Male,79538.66,Suburban,Bachelor,Divorced,2021-10-15,11,327.93,29.81,209,Beauty,Net Banking,Free,2382,0,1,12,28,0
+CUST0279,18,Female,52996.92,Urban,Bachelor,Married,2023-05-15,34,4759.14,139.97,183,Groceries,Credit Card,Free,3231,7,0,22,58,0
+CUST0280,28,Male,50926.52,Urban,Master,Divorced,2022-01-11,48,7937.11,165.36,107,Sports,Debit Card,Basic,2311,7,4,28,49,0
+CUST0281,45,Male,37440.35,Urban,Master,Single,2022-07-25,20,2231.26,111.56,188,Books,Credit Card,Free,3601,3,4,25,4,0
+CUST0282,42,Female,38462.39,Urban,Bachelor,Divorced,2023-08-06,49,1462.58,29.85,264,Sports,Credit Card,Free,1500,7,0,3,23,1
+CUST0283,67,Female,,Suburban,High School,Married,2022-05-27,42,4888.16,116.38,86,Sports,UPI,Basic,1568,6,0,1,28,0
+CUST0284,40,Male,62347.31,Suburban,Bachelor,Divorced,2021-06-04,35,6595.22,188.43,324,Beauty,Net Banking,Enterprise,3281,1,1,8,28,0
+CUST0285,48,Female,73271.69,Urban,High School,Married,2023-06-27,47,5995.81,127.57,331,Clothing,Credit Card,Enterprise,1519,4,1,17,59,0
+CUST0286,47,Female,38936.42,Urban,Bachelor,Married,2024-02-02,,2651.15,165.7,137,Books,Debit Card,Basic,1918,9,1,,25,0
+CUST0287,59,Female,84853.77,Suburban,Master,Divorced,2021-07-20,31,5084.85,164.03,346,Sports,Cash on Delivery,Free,4089,3,3,,39,1
+CUST0288,52,Female,49577.53,Suburban,Master,Single,2021-04-14,,7511.33,187.78,336,Sports,Net Banking,Free,1865,2,4,25,2,1
+CUST0289,24,Male,54572.65,Urban,Master,Single,2024-08-28,5,793.21,158.64,95,Clothing,Debit Card,Free,1405,0,0,14,1,0
+CUST0290,33,Male,40055.77,Rural,PhD,Married,2024-01-13,,3555.48,154.59,326,Beauty,Net Banking,Basic,2723,4,4,,24,0
+CUST0291,43,Male,15000.0,Rural,Bachelor,Married,2021-01-31,26,1615.6,62.14,245,Books,Debit Card,Basic,4,9,4,,18,0
+CUST0292,65,Female,72680.91,Urban,Master,Divorced,2021-07-11,19,584.94,30.79,90,Sports,Credit Card,Basic,1168,7,1,22,39,0
+CUST0293,69,Female,69736.88,Urban,Bachelor,Single,2022-04-30,24,2716.03,113.17,59,Home & Garden,Credit Card,Basic,2398,8,1,1,1,0
+CUST0294,66,Male,49373.45,Suburban,High School,Married,2021-12-07,1,42.4,42.4,28,Beauty,Credit Card,Free,2630,6,4,5,18,1
+CUST0295,19,Male,56339.81,Rural,High School,Married,2023-04-13,8,1545.56,193.2,72,Books,Debit Card,Basic,347,0,1,28,0,0
+CUST0296,18,Female,65318.78,Rural,Bachelor,Single,2023-09-22,27,1949.03,72.19,270,Sports,Cash on Delivery,Free,4220,0,3,26,26,1
+CUST0297,65,Other,23749.08,Urban,Bachelor,Married,2023-09-13,37,6420.61,173.53,24,Sports,Net Banking,Basic,1813,0,0,4,53,0
+CUST0298,29,Female,44418.95,Urban,Bachelor,Single,2022-03-14,2,179.54,89.77,112,Clothing,Debit Card,Basic,3342,1,4,16,44,0
+CUST0299,22,Male,70885.29,Suburban,Master,Single,2023-04-02,19,1485.32,78.17,300,Books,Debit Card,Basic,2574,0,0,1,54,0
+CUST0300,54,Male,29914.21,Suburban,High School,Widowed,2021-05-01,5,941.64,188.33,56,Home & Garden,Credit Card,Basic,3825,3,3,17,51,0
+CUST0301,49,Male,60871.16,Urban,High School,Married,2021-12-04,38,3245.13,85.4,223,Beauty,UPI,Basic,4593,9,1,9,48,0
+CUST0302,26,Female,27868.36,Rural,Diploma,Married,2023-02-16,32,2888.06,90.25,120,Groceries,Net Banking,Free,52,8,2,9,34,0
+CUST0303,58,Male,64328.6,Suburban,High School,Widowed,2021-01-05,0,0.0,0.0,179,Electronics,Credit Card,Free,148,3,3,5,40,1
+CUST0304,52,Female,54287.17,Suburban,Bachelor,Married,2023-03-11,36,5064.49,140.68,288,Home & Garden,Credit Card,Basic,502,3,2,26,4,0
+CUST0305,36,Male,,Rural,Bachelor,Divorced,2022-06-28,5,359.96,71.99,281,Groceries,UPI,Free,869,6,0,11,37,0
+CUST0306,65,Female,78294.79,Suburban,Bachelor,Married,2023-07-21,44,5517.99,125.41,189,Home & Garden,UPI,Basic,3521,8,4,16,3,0
+CUST0307,33,Female,40308.17,Urban,High School,Divorced,2022-08-08,33,4172.63,126.44,66,Books,Debit Card,Premium,4314,6,1,26,16,0
+CUST0308,20,Female,38794.95,Suburban,High School,Single,2023-05-17,46,6874.97,149.46,298,Groceries,UPI,Enterprise,3871,0,3,12,52,0
+CUST0309,37,Male,59011.38,Urban,High School,Divorced,2024-11-27,14,2158.01,154.14,249,Books,UPI,Enterprise,1300,0,1,19,20,0
+CUST0310,41,Male,77972.75,Suburban,Bachelor,Single,2024-02-13,44,4954.46,112.6,76,Groceries,Credit Card,Free,2499,3,2,27,52,0
+CUST0311,50,Male,34683.56,Urban,Bachelor,Single,2024-09-17,25,1989.46,79.58,137,Home & Garden,Debit Card,Enterprise,4033,3,2,15,47,0
+CUST0312,41,Female,,Suburban,High School,Married,2023-09-24,13,2219.64,170.74,164,Clothing,Debit Card,Basic,3289,0,4,9,30,0
+CUST0313,69,Female,63576.33,Urban,Bachelor,Married,2021-11-14,6,454.65,75.77,233,Home & Garden,Net Banking,Basic,4833,5,2,26,47,0
+CUST0314,28,Female,68862.11,Urban,Master,Married,2022-01-24,45,5010.82,111.35,255,Books,Cash on Delivery,Free,3853,9,4,20,21,1
+CUST0315,66,Female,58528.83,Urban,High School,Married,2022-08-31,30,2766.76,92.23,294,Home & Garden,Net Banking,Premium,2451,1,3,1,10,1
+CUST0316,25,Female,47659.44,Urban,Bachelor,Married,2022-03-22,23,4000.02,173.91,170,Groceries,UPI,Free,4385,4,4,1,33,0
+CUST0317,53,Male,38448.2,Suburban,Master,Single,2021-04-30,30,2932.36,97.75,317,Electronics,UPI,Premium,338,7,2,22,48,0
+CUST0318,55,Female,56722.88,Suburban,Bachelor,Single,2024-04-01,28,2505.94,89.5,174,Groceries,UPI,Free,2824,2,0,6,14,0
+CUST0319,57,Male,33557.22,Suburban,Bachelor,Single,2024-01-16,41,5910.9,144.17,345,Sports,Cash on Delivery,Basic,1693,8,4,,49,0
+CUST0320,37,Male,15000.0,Urban,Bachelor,Married,2021-05-05,31,3981.62,128.44,18,Home & Garden,Credit Card,Basic,986,6,1,0,9,0
+CUST0321,52,Female,63731.2,Urban,PhD,Single,2022-10-05,16,628.87,39.3,70,Beauty,Debit Card,Free,3490,8,0,11,37,0
+CUST0322,65,Male,73078.7,Urban,Master,Married,2021-04-28,13,1449.12,111.47,338,,UPI,Free,2733,0,4,12,31,1
+CUST0323,42,Male,15000.0,Urban,Bachelor,Married,2021-04-13,39,5943.06,152.39,116,Clothing,UPI,Basic,3767,4,1,11,52,0
+CUST0324,52,Female,34805.39,Rural,Master,Single,2024-04-11,35,6950.07,198.57,80,Books,Credit Card,Free,4076,2,0,18,47,0
+CUST0325,42,Male,67383.09,Urban,Bachelor,Married,2023-09-04,47,6262.58,133.25,15,,UPI,Basic,2006,3,4,8,30,0
+CUST0326,46,Female,96149.91,Urban,Bachelor,Divorced,2023-10-27,23,1993.01,86.65,176,Groceries,Net Banking,Basic,3107,3,3,9,36,0
+CUST0327,35,Male,55415.87,Urban,Bachelor,Single,2023-12-24,44,2671.12,60.71,269,Clothing,Debit Card,Premium,4468,6,1,16,43,0
+CUST0328,63,Male,40439.94,Urban,High School,Married,2021-11-19,26,4604.85,177.11,119,Home & Garden,Net Banking,Basic,3330,9,3,17,27,0
+CUST0329,35,Male,51342.07,Suburban,Master,Married,2021-04-27,24,3998.92,166.62,299,Groceries,Debit Card,Free,3041,7,2,7,30,0
+CUST0330,19,Male,,Suburban,Bachelor,Married,2023-11-07,31,1925.29,62.11,188,Groceries,Cash on Delivery,Free,530,9,4,6,5,0
+CUST0331,52,Female,42080.72,Urban,Bachelor,Married,2021-06-14,17,953.93,56.11,57,Sports,Debit Card,Free,923,4,4,8,13,0
+CUST0332,33,Male,39016.16,Urban,Diploma,Married,2022-01-16,45,6692.61,148.72,199,Sports,UPI,Enterprise,4118,9,1,9,57,0
+CUST0333,58,Female,45345.13,Urban,High School,Married,2021-05-21,17,1303.75,76.69,17,Electronics,Credit Card,Premium,240,6,4,11,22,0
+CUST0334,53,Male,35933.43,Urban,Bachelor,Single,2024-05-03,36,2705.46,75.15,288,Sports,Credit Card,Free,1896,2,2,14,15,0
+CUST0335,50,Female,57453.41,Urban,High School,Married,2021-05-20,25,1185.31,47.41,55,Books,UPI,Free,3324,2,4,14,24,0
+CUST0336,21,Female,87493.57,Rural,Master,Married,2024-10-14,8,540.12,67.52,269,Beauty,Debit Card,Premium,813,2,0,27,38,0
+CUST0337,50,Female,61461.59,Suburban,Master,Single,2022-04-27,34,3296.35,96.95,303,Groceries,Debit Card,Premium,4750,3,3,3,1,1
+CUST0338,31,Male,49952.93,Suburban,Bachelor,Married,2023-04-07,7,1063.38,151.91,87,Sports,Credit Card,Premium,782,5,2,3,37,0
+CUST0339,38,Male,49163.77,Urban,Master,Widowed,2021-09-03,19,1530.17,80.54,318,Electronics,Net Banking,Premium,4055,4,2,22,40,0
+CUST0340,65,Male,23736.18,Urban,Bachelor,Married,2024-03-12,41,3245.1,79.15,29,Home & Garden,Net Banking,Basic,7,7,3,0,38,0
+CUST0341,37,Female,72662.2,Suburban,Master,Married,2022-05-20,21,1496.97,71.28,22,Beauty,Credit Card,Free,3773,4,3,25,33,0
+CUST0342,25,Male,53443.26,Suburban,Bachelor,Divorced,2024-03-31,18,1909.64,106.09,321,Sports,UPI,Basic,4670,4,2,11,50,0
+CUST0343,24,Female,51390.4,Suburban,Bachelor,Married,2024-05-02,29,1522.92,52.51,285,Groceries,Net Banking,Basic,3139,9,3,24,39,0
+CUST0344,20,Female,118862.15,Urban,Diploma,Married,2021-03-23,27,2900.17,107.41,48,Home & Garden,UPI,Basic,3789,1,1,1,42,0
+CUST0345,34,Male,,Suburban,Bachelor,Married,2024-06-22,34,4989.55,146.75,5,Books,Debit Card,Basic,4051,4,3,14,24,0
+CUST0346,50,Female,39964.18,Urban,High School,Divorced,2021-06-17,42,1065.22,25.36,250,Groceries,UPI,Free,517,6,0,16,35,0
+CUST0347,65,Male,46472.85,Rural,Bachelor,Married,2023-05-09,10,217.6,21.76,163,Home & Garden,Credit Card,Free,3190,1,0,6,15,0
+CUST0348,29,Male,77968.91,Suburban,Diploma,Married,2024-09-08,30,1005.66,33.52,202,Books,Debit Card,Basic,3102,5,1,5,56,0
+CUST0349,68,Female,57265.41,Suburban,Bachelor,Married,2024-04-10,48,5588.1,116.42,101,Books,Credit Card,Free,4578,6,3,11,17,0
+CUST0350,39,Female,26234.44,Urban,High School,Widowed,2024-03-03,47,8168.69,173.8,71,Beauty,UPI,Basic,2716,4,0,18,12,0
+CUST0351,39,Female,73384.58,Suburban,Bachelor,Married,2023-12-07,38,793.41,20.88,163,Groceries,Credit Card,Premium,578,8,4,0,58,0
+CUST0352,63,Male,41637.12,Urban,Bachelor,Single,2022-10-10,35,6600.97,188.6,173,Sports,Cash on Delivery,Premium,4482,3,3,27,36,0
+CUST0353,47,Male,92465.96,Urban,High School,Divorced,2022-06-19,,1134.77,39.13,141,Sports,Debit Card,Basic,4507,9,1,20,26,0
+CUST0354,55,Female,76600.96,Urban,Master,Married,2022-02-23,22,3774.25,171.56,138,Electronics,Credit Card,Basic,1865,0,3,25,33,0
+CUST0355,55,Female,46053.56,Suburban,Diploma,Single,2024-10-03,18,1924.45,106.91,66,Home & Garden,Debit Card,Free,1376,7,2,13,10,0
+CUST0356,62,Female,80620.33,Urban,Bachelor,Married,2022-10-06,11,1525.53,138.68,198,Electronics,Credit Card,Basic,2938,7,2,3,0,0
+CUST0357,68,Male,56357.11,Urban,Bachelor,Married,2022-05-04,,1566.92,111.92,328,Clothing,Debit Card,Basic,905,6,0,4,12,0
+CUST0358,25,Female,72055.47,Rural,Bachelor,Divorced,2022-06-28,30,3176.06,105.87,228,Sports,Debit Card,Basic,964,7,2,0,29,0
+CUST0359,44,Male,64694.66,Urban,High School,Single,2023-03-22,42,7151.84,170.28,281,Home & Garden,Credit Card,Premium,1976,1,1,,4,1
+CUST0360,44,Male,38072.87,Suburban,PhD,Divorced,2021-09-26,36,5618.14,156.06,172,Beauty,Credit Card,Basic,4759,2,0,20,17,0
+CUST0361,51,Female,42129.0,Urban,Bachelor,Married,2024-10-07,36,3852.45,107.01,316,Electronics,Debit Card,Free,4920,8,1,5,13,0
+CUST0362,38,Male,75599.22,Urban,Bachelor,Single,2024-08-14,,561.32,40.09,40,Beauty,Credit Card,Free,1887,0,1,4,12,0
+CUST0363,47,Female,48304.49,Suburban,Master,Widowed,2022-09-07,28,1141.63,40.77,7,Beauty,Net Banking,Basic,2447,7,2,1,31,0
+CUST0364,50,Male,46927.03,Urban,Bachelor,Married,2023-07-26,49,8049.58,164.28,174,Beauty,UPI,Basic,991,7,2,24,6,0
+CUST0365,45,Male,35897.55,Urban,Bachelor,Single,2022-10-10,42,4842.19,115.29,151,Electronics,UPI,Premium,3556,6,1,20,7,0
+CUST0366,64,Female,63471.98,Suburban,High School,Married,2021-05-29,25,2667.15,106.69,211,Clothing,Debit Card,Basic,3959,4,2,26,49,0
+CUST0367,50,Female,96250.5,Suburban,Master,Divorced,2021-01-20,43,6127.59,142.5,302,Books,UPI,Basic,3604,3,2,26,6,0
+CUST0368,22,Female,33649.34,Suburban,Diploma,Single,2023-07-28,1,174.59,174.59,86,Books,Cash on Delivery,Basic,1083,9,2,4,51,0
+CUST0369,65,Female,55484.39,Urban,Bachelor,Single,2024-06-26,19,2530.75,133.2,253,Electronics,Credit Card,Basic,434,9,3,25,48,0
+CUST0370,36,Female,83244.41,Urban,Diploma,Single,2024-02-28,14,2202.38,157.31,21,Books,Credit Card,Basic,20,9,1,8,15,0
+CUST0371,21,Female,53407.17,Suburban,High School,Single,2021-07-24,,473.25,157.75,257,Groceries,Credit Card,Basic,2922,9,4,18,42,1
+CUST0372,52,Female,,Suburban,Bachelor,Married,2021-05-31,,1766.67,84.13,33,Books,Credit Card,Basic,1925,5,1,20,30,0
+CUST0373,66,Male,33752.13,Suburban,Bachelor,Married,2024-01-07,49,3397.41,69.33,260,Sports,Credit Card,Free,1472,0,0,14,50,0
+CUST0374,34,Female,63566.14,Suburban,Bachelor,Single,2022-03-13,,6075.75,164.21,234,Electronics,UPI,Premium,1099,4,2,12,26,0
+CUST0375,61,Male,51257.11,Suburban,Bachelor,Single,2023-11-03,22,1933.63,87.89,3,Books,Debit Card,Free,2637,3,2,11,59,0
+CUST0376,45,Other,74714.6,Urban,Bachelor,Single,2022-06-28,,4565.01,182.6,347,Electronics,Cash on Delivery,Free,389,3,4,4,32,1
+CUST0377,47,Female,78747.72,Urban,High School,Divorced,2021-09-29,10,325.44,32.54,308,,Credit Card,Free,3413,6,0,1,52,1
+CUST0378,46,Male,106791.27,Suburban,Bachelor,Single,2022-12-16,27,822.94,30.48,227,,Debit Card,Free,2615,8,3,26,28,1
+CUST0379,63,Female,66592.66,Urban,High School,Widowed,2021-05-21,1,186.86,186.86,284,,Cash on Delivery,Basic,1354,7,1,3,7,1
+CUST0380,23,Female,61515.93,Urban,Master,Married,2022-05-16,7,957.05,136.72,70,Sports,Net Banking,Free,4521,7,3,26,32,0
+CUST0381,52,Male,58887.69,Rural,High School,Single,2023-01-27,28,2473.18,88.33,313,Books,Debit Card,Free,5,4,0,26,40,0
+CUST0382,58,Female,47936.67,Rural,High School,Divorced,2022-08-07,10,1559.11,155.91,364,,UPI,Basic,190,5,4,17,18,0
+CUST0383,54,Female,61769.68,Urban,Bachelor,Married,2021-11-20,36,5076.68,141.02,254,Books,Net Banking,Basic,147,1,0,20,20,0
+CUST0384,41,Male,49091.97,Urban,Bachelor,Married,2023-06-17,17,1965.48,115.62,144,Electronics,Debit Card,Free,4500,2,4,9,40,0
+CUST0385,46,Female,58369.22,Urban,PhD,Widowed,2024-01-18,49,1852.06,37.8,24,Beauty,Credit Card,Basic,4353,4,3,12,20,0
+CUST0386,66,Male,81351.95,Suburban,Bachelor,Single,2024-12-11,13,2160.5,166.19,234,Books,Net Banking,Premium,3550,1,3,11,24,0
+CUST0387,63,Female,34869.15,Rural,Bachelor,Single,2022-09-12,9,1582.96,175.88,333,,Debit Card,Enterprise,4919,2,0,1,41,0
+CUST0388,48,Other,77797.57,Urban,Master,Married,2024-06-06,34,1733.67,50.99,175,Groceries,Credit Card,Basic,4105,3,0,25,55,0
+CUST0389,52,Female,81342.3,Urban,Bachelor,Single,2024-09-01,8,1384.74,173.09,332,Sports,Debit Card,Free,1110,5,2,14,22,0
+CUST0390,50,Male,52638.63,Rural,High School,Single,2023-12-20,34,6052.43,178.01,325,Beauty,Debit Card,Premium,3833,4,4,13,10,0
+CUST0391,69,Female,15000.0,Urban,Bachelor,Single,2021-01-17,10,1188.97,118.9,357,Sports,Net Banking,Basic,4933,9,2,,32,0
+CUST0392,38,Female,42843.56,Suburban,Diploma,Single,2024-09-29,43,5938.83,138.11,159,Books,Credit Card,Free,624,3,1,9,19,0
+CUST0393,49,Male,80939.89,Rural,Bachelor,Married,2024-02-10,,976.83,88.8,348,Books,Net Banking,Premium,4125,1,1,21,24,0
+CUST0394,40,Female,54542.64,Urban,Bachelor,Single,2022-09-06,2,141.44,70.72,348,Groceries,Debit Card,Basic,2175,4,0,7,25,1
+CUST0395,50,Male,35013.96,Suburban,High School,Married,2024-09-20,38,5698.36,149.96,286,Books,Debit Card,Enterprise,3149,4,3,24,39,0
+CUST0396,20,Female,44904.5,Urban,High School,Married,2021-08-01,,2276.79,175.14,18,Groceries,Credit Card,Premium,1078,6,1,14,51,0
+CUST0397,35,Male,71812.4,Urban,Bachelor,Married,2021-10-03,27,3718.82,137.73,44,,UPI,Basic,3551,0,1,12,11,0
+CUST0398,42,Male,65934.67,Suburban,Bachelor,Single,2022-06-26,10,1120.86,112.09,155,Books,Cash on Delivery,Premium,2352,3,2,7,31,0
+CUST0399,59,Male,50221.36,Urban,High School,Married,2021-08-25,38,1847.05,48.61,355,Electronics,Debit Card,Basic,545,4,2,20,32,0
+CUST0400,48,Female,47663.51,Rural,Diploma,Single,2021-08-08,24,710.94,29.62,231,Home & Garden,Credit Card,Basic,1195,7,1,20,9,0
+CUST0401,20,Male,47164.84,Suburban,Master,Married,2024-02-08,20,2004.49,100.22,316,Clothing,UPI,Premium,2069,7,0,21,3,0
+CUST0402,57,Female,36551.8,Urban,Bachelor,Divorced,2021-11-15,9,259.95,28.88,225,Home & Garden,Net Banking,Basic,3358,0,2,13,14,0
+CUST0403,63,Male,87307.51,Urban,Master,Married,2022-07-12,42,5144.17,122.48,217,Home & Garden,Credit Card,Premium,2438,4,1,0,50,0
+CUST0404,41,Male,48553.59,Urban,High School,Married,2022-08-01,14,1244.48,88.89,56,Sports,UPI,Premium,616,9,3,12,5,0
+CUST0405,67,Female,79343.17,Urban,Bachelor,Married,2024-05-23,18,2813.29,156.29,31,Groceries,UPI,Enterprise,4244,0,2,26,26,0
+CUST0406,49,Female,85426.32,Urban,Bachelor,Married,2022-03-08,47,3525.79,75.02,357,Sports,Debit Card,Premium,3343,0,1,7,4,0
+CUST0407,64,Male,74966.22,Urban,Master,Divorced,2022-12-04,21,2661.47,126.74,59,Beauty,Debit Card,Basic,1811,1,4,17,4,0
+CUST0408,39,Female,46367.59,Urban,Master,Divorced,2022-02-21,20,2335.66,116.78,353,Clothing,Credit Card,Free,171,1,2,21,17,0
+CUST0409,40,Female,63074.6,Suburban,Bachelor,Single,2024-11-08,43,896.47,20.85,235,Beauty,Net Banking,Premium,4142,8,4,29,27,0
+CUST0410,19,Female,54516.09,Suburban,Diploma,Married,2024-07-22,31,1023.93,33.03,107,Electronics,UPI,Free,625,3,2,29,34,0
+CUST0411,44,Male,36925.96,Suburban,High School,Divorced,2022-06-25,,3541.05,72.27,191,Clothing,Debit Card,Free,4063,2,2,,58,0
+CUST0412,59,Male,61487.19,Urban,PhD,Widowed,2023-11-02,22,3933.65,178.8,18,,Debit Card,Free,2254,0,4,12,21,0
+CUST0413,19,Female,31419.2,Urban,Diploma,Married,2023-09-28,12,557.55,46.46,226,Books,Credit Card,Premium,452,1,0,2,33,0
+CUST0414,43,Male,78753.59,Suburban,High School,Married,2022-05-30,4,591.84,147.96,167,Books,Net Banking,Premium,1418,5,1,17,3,0
+CUST0415,34,Female,45707.65,Urban,Master,Single,2021-04-15,3,585.62,195.21,71,Sports,Debit Card,Basic,753,8,0,9,17,0
+CUST0416,57,Female,59023.19,Urban,High School,Widowed,2021-07-09,27,4382.16,162.3,362,Beauty,Debit Card,Basic,3372,4,0,4,40,0
+CUST0417,50,Female,60665.76,Suburban,Bachelor,Single,2024-07-23,13,828.49,63.73,54,Sports,Debit Card,Basic,2723,3,1,26,50,0
+CUST0418,26,Female,49821.9,Suburban,Bachelor,Married,2023-05-18,7,1284.54,183.51,245,Sports,Debit Card,Basic,3010,4,3,24,25,0
+CUST0419,60,Other,66733.88,Suburban,Bachelor,Single,2022-07-21,8,294.07,36.76,350,Home & Garden,Credit Card,Basic,2911,8,0,,41,0
+CUST0420,65,Male,45501.93,Urban,Diploma,Single,2021-04-01,34,3545.03,104.27,76,Electronics,Credit Card,Free,1225,6,0,29,21,0
+CUST0421,56,Female,72425.95,Suburban,Master,Married,2021-01-08,36,6471.27,179.76,35,Books,Credit Card,Free,167,7,0,7,46,0
+CUST0422,46,Male,28080.41,Suburban,Bachelor,Widowed,2022-11-15,20,2708.56,135.43,267,,Net Banking,Basic,3685,3,3,23,32,0
+CUST0423,59,Male,57527.59,Suburban,Master,Single,2021-09-25,17,1605.75,94.46,317,Sports,Credit Card,Basic,85,7,2,6,42,0
+CUST0424,43,Female,93778.58,Suburban,Diploma,Married,2024-07-28,32,2326.6,72.71,300,Groceries,Credit Card,Basic,1677,5,4,20,13,0
+CUST0425,52,Female,34993.37,Suburban,High School,Single,2022-06-21,7,612.63,87.52,121,Home & Garden,Net Banking,Enterprise,1982,4,4,17,30,0
+CUST0426,67,Other,41445.1,Suburban,Diploma,Single,2021-11-27,48,5357.26,111.61,324,Sports,Credit Card,Free,4944,6,3,13,9,1
+CUST0427,42,Female,65278.16,Urban,High School,Married,2023-06-24,16,1238.85,77.43,25,Books,UPI,Free,1486,5,0,14,50,0
+CUST0428,41,Male,58591.64,Suburban,Master,Married,2024-02-04,42,8165.4,194.41,160,Sports,Debit Card,Basic,441,2,4,9,23,0
+CUST0429,30,Male,62012.6,Suburban,Bachelor,Single,2024-12-16,30,5638.62,187.95,84,Electronics,Credit Card,Free,270,4,3,25,20,0
+CUST0430,24,Female,64783.74,Suburban,High School,Single,2023-05-26,33,5831.79,176.72,114,Beauty,Debit Card,Free,343,8,1,20,47,0
+CUST0431,53,Male,67694.43,Urban,Bachelor,Single,2024-02-23,5,479.65,95.93,223,Clothing,Credit Card,Free,1206,6,4,11,7,1
+CUST0432,62,Male,77194.0,Urban,Bachelor,Single,2021-01-20,21,3033.12,144.43,166,Home & Garden,Net Banking,Basic,3081,3,1,6,31,0
+CUST0433,37,Male,63196.37,Rural,Bachelor,Widowed,2021-08-18,13,2372.62,182.51,191,Home & Garden,Debit Card,Free,1257,6,0,27,30,0
+CUST0434,18,Male,50174.85,Suburban,High School,Divorced,2021-06-04,2,346.15,173.08,175,Home & Garden,Credit Card,Premium,2291,4,4,27,33,0
+CUST0435,25,Male,68451.47,Rural,Bachelor,Single,2024-11-16,11,1040.37,94.58,1,Sports,Credit Card,Basic,1532,1,3,6,22,0
+CUST0436,63,Male,92997.64,Suburban,Diploma,Married,2021-11-02,35,1408.03,40.23,229,Electronics,Debit Card,Free,3422,5,2,10,24,0
+CUST0437,33,Male,52347.33,Suburban,Bachelor,Divorced,2024-01-23,11,369.75,33.61,86,Sports,Credit Card,Premium,4362,6,4,12,6,0
+CUST0438,31,Male,35509.41,Suburban,High School,Single,2021-03-15,44,5450.35,123.87,62,Sports,Credit Card,Free,1653,7,4,14,18,0
+CUST0439,29,Other,,Rural,Bachelor,Divorced,2023-01-27,1,135.67,135.67,320,Beauty,Debit Card,Premium,4988,5,4,17,6,1
+CUST0440,68,Male,,Suburban,High School,Divorced,2024-04-07,1,172.97,172.97,206,Groceries,Net Banking,Enterprise,238,7,4,6,46,1
+CUST0441,40,Male,15000.0,Suburban,Master,Single,2024-02-06,14,1017.14,72.65,105,Electronics,Debit Card,Free,914,6,3,5,7,0
+CUST0442,32,Female,71948.43,Urban,Master,Single,2021-10-31,22,1103.18,50.14,318,Home & Garden,UPI,Enterprise,1438,1,3,22,13,0
+CUST0443,45,Male,44293.44,Urban,Bachelor,Widowed,2023-05-31,28,2470.19,88.22,291,Clothing,Net Banking,Premium,3016,5,2,10,0,0
+CUST0444,51,Female,53189.33,Suburban,Bachelor,Married,2021-09-19,,1338.3,83.64,250,Home & Garden,Credit Card,Enterprise,1460,8,3,7,12,0
+CUST0445,19,Female,,Urban,Master,Single,2021-03-27,31,1359.18,43.84,13,Sports,Net Banking,Basic,3079,5,3,19,2,0
+CUST0446,49,Male,58809.99,Urban,Bachelor,Single,2022-09-24,6,846.07,141.01,163,Electronics,Net Banking,Free,2258,3,0,0,52,0
+CUST0447,40,Male,69189.04,Urban,Master,Married,2023-01-17,29,3235.37,111.56,43,Books,Debit Card,Premium,366,6,0,7,27,0
+CUST0448,39,Female,46290.27,Urban,Bachelor,Married,2021-03-23,27,4044.66,149.8,111,Electronics,Cash on Delivery,Free,2991,2,1,7,37,0
+CUST0449,68,Female,65262.12,Urban,Master,Married,2023-01-03,13,1085.3,83.48,205,Electronics,Credit Card,Free,3741,4,2,18,50,0
+CUST0450,42,Male,49809.07,Urban,Bachelor,Widowed,2022-03-07,43,3380.94,78.63,256,Groceries,Credit Card,Free,85,0,0,2,14,1
+CUST0451,39,Female,69776.21,Rural,Bachelor,Single,2024-10-28,29,3046.85,105.06,307,Home & Garden,Net Banking,Free,2493,9,2,4,35,1
+CUST0452,39,Male,67307.35,Suburban,Diploma,Married,2022-05-27,16,2846.93,177.93,144,Groceries,Debit Card,Basic,4715,2,2,29,52,0
+CUST0453,66,Other,36291.23,Urban,Bachelor,Married,2024-09-27,31,844.77,27.25,146,Books,Debit Card,Premium,131,7,4,2,2,0
+CUST0454,69,Male,76719.64,Urban,Bachelor,Married,2021-07-30,45,7419.15,164.87,301,Books,Credit Card,Enterprise,903,8,2,14,3,0
+CUST0455,59,Female,44280.73,Suburban,High School,Single,2022-12-26,5,432.09,86.42,164,Beauty,Net Banking,Free,3456,8,4,13,4,0
+CUST0456,23,Female,71161.16,Urban,Bachelor,Widowed,2024-02-21,23,3998.12,173.83,169,Clothing,Net Banking,Enterprise,1221,9,1,,49,0
+CUST0457,32,Female,62345.75,Suburban,Bachelor,Divorced,2023-04-13,5,821.98,164.4,298,,UPI,Enterprise,1763,1,1,14,25,0
+CUST0458,60,Female,91763.67,Suburban,High School,Married,2024-06-25,26,2152.2,82.78,233,Sports,Cash on Delivery,Free,2804,3,1,23,24,0
+CUST0459,54,Male,50530.68,Suburban,High School,Married,2021-11-13,17,2463.26,144.9,271,Groceries,Debit Card,Free,1226,4,4,16,9,1
+CUST0460,50,Male,48013.66,Urban,Bachelor,Single,2022-04-30,23,1120.88,48.73,60,Groceries,Credit Card,Premium,1284,2,4,17,7,0
+CUST0461,25,Male,54611.61,Suburban,Master,Married,2021-11-29,36,6527.9,181.33,296,Beauty,UPI,Basic,689,0,1,1,11,0
+CUST0462,61,Male,48936.4,Urban,Bachelor,Married,2021-12-29,23,2134.59,92.81,235,Sports,Net Banking,Premium,4782,5,4,11,53,0
+CUST0463,61,Female,70998.84,Rural,High School,Married,2023-04-25,37,3774.47,102.01,165,Electronics,Credit Card,Premium,4881,9,3,15,57,0
+CUST0464,22,Male,22673.79,Suburban,Master,Widowed,2021-02-20,33,4852.21,147.04,194,Sports,Credit Card,Basic,4435,1,3,3,58,0
+CUST0465,56,Male,33926.35,Urban,High School,Married,2022-01-03,39,6542.3,167.75,234,Home & Garden,Net Banking,Free,4507,8,4,24,2,1
+CUST0466,21,Other,33643.94,Urban,Bachelor,Married,2022-11-12,46,2876.92,62.54,183,Beauty,Cash on Delivery,Basic,1996,0,4,1,26,0
+CUST0467,23,Female,74006.15,Urban,High School,Married,2023-04-24,14,1946.6,139.04,333,Sports,UPI,Free,4381,8,0,27,49,0
+CUST0468,62,Female,89212.27,Suburban,High School,Single,2024-10-03,10,905.6,90.56,232,Electronics,Credit Card,Basic,1109,6,0,13,22,0
+CUST0469,49,Other,52911.02,Urban,High School,Married,2022-05-24,21,1813.7,86.37,361,Sports,Cash on Delivery,Premium,4945,9,2,10,39,0
+CUST0470,69,Male,51623.57,Suburban,Bachelor,Single,2022-07-01,23,3316.71,144.2,107,Groceries,Net Banking,Basic,429,1,2,12,57,0
+CUST0471,47,Male,56401.04,Urban,High School,Married,2021-11-23,0,0.0,0.0,223,Clothing,Debit Card,Enterprise,4126,5,2,27,32,1
+CUST0472,64,Female,78237.57,Suburban,Bachelor,Married,2024-12-07,17,1399.09,82.3,80,Groceries,Net Banking,Basic,3781,7,1,24,13,0
+CUST0473,52,Female,36452.94,Suburban,Bachelor,Married,2021-08-10,43,7329.78,170.46,234,Books,Net Banking,Premium,602,1,3,6,53,0
+CUST0474,57,Male,59767.38,Suburban,Bachelor,Married,2023-02-23,11,420.53,38.23,184,Clothing,Cash on Delivery,Basic,439,4,1,9,22,0
+CUST0475,69,Female,74503.95,Suburban,Bachelor,Married,2021-03-21,42,5949.75,141.66,185,Books,Net Banking,Enterprise,984,5,4,23,30,0
+CUST0476,33,Male,65021.88,Urban,Master,Single,2023-08-22,27,1748.81,64.77,134,Sports,UPI,Premium,1918,2,0,,12,0
+CUST0477,30,Male,58791.63,Urban,High School,Divorced,2022-04-01,39,888.8,22.79,220,Home & Garden,UPI,Free,4507,1,4,28,56,1
+CUST0478,67,Female,75020.92,Suburban,Bachelor,Single,2022-02-13,6,300.11,50.02,288,Sports,Debit Card,Enterprise,527,5,4,20,11,0
+CUST0479,59,Female,15000.0,Urban,High School,Single,2023-08-01,22,2842.38,129.2,364,,UPI,Basic,4405,2,0,24,34,0
+CUST0480,47,Female,68557.51,Urban,High School,Married,2022-12-18,20,2952.86,147.64,202,Sports,Net Banking,Free,2996,1,4,27,17,1
+CUST0481,36,Male,41918.49,Urban,Bachelor,Single,2022-09-18,33,785.08,23.79,146,Clothing,Cash on Delivery,Basic,3467,0,2,3,20,0
+CUST0482,34,Female,18387.34,Urban,Bachelor,Single,2022-04-12,10,265.57,26.56,324,Groceries,Debit Card,Premium,1361,7,0,17,44,0
+CUST0483,36,Male,,Urban,PhD,Married,2022-04-02,21,3831.61,182.46,127,Home & Garden,UPI,Basic,703,0,4,5,46,0
+CUST0484,45,Male,82473.17,Rural,Bachelor,Married,2021-02-18,41,1361.0,33.2,135,Books,Debit Card,Free,662,4,2,1,41,0
+CUST0485,43,Female,52251.03,Urban,Diploma,Married,2024-09-13,34,6152.39,180.95,114,Sports,UPI,Premium,364,5,2,2,0,0
+CUST0486,54,Female,74057.49,Suburban,High School,Widowed,2022-01-31,28,1709.96,61.07,264,Sports,UPI,Premium,922,2,3,13,37,0
+CUST0487,43,Female,87245.57,Urban,High School,Married,2023-03-28,41,6281.33,153.2,64,Groceries,Credit Card,Basic,3856,6,2,7,40,0
+CUST0488,40,Female,81298.29,Suburban,High School,Divorced,2022-11-04,27,2045.3,75.75,135,,Debit Card,Free,175,1,1,15,41,0
+CUST0489,26,Female,87799.29,Urban,High School,Single,2022-07-25,17,2967.78,174.58,41,Beauty,Credit Card,Free,935,6,0,18,46,0
+CUST0490,29,Female,69842.55,Rural,Bachelor,Married,2021-05-23,13,1899.06,146.08,296,Books,Credit Card,Premium,381,1,0,17,8,0
+CUST0491,18,Male,56508.67,Rural,Bachelor,Divorced,2022-07-26,17,1569.55,92.33,3,Sports,Net Banking,Premium,305,4,0,5,22,0
+CUST0492,18,Male,22960.68,Urban,High School,Married,2022-12-21,27,910.83,33.73,194,Sports,Credit Card,Free,4697,6,4,13,13,0
+CUST0493,64,Male,50078.75,Rural,Diploma,Married,2024-08-06,23,3493.38,151.89,110,Beauty,Debit Card,Free,2390,2,4,2,10,0
+CUST0494,51,Male,38135.07,Rural,Master,Married,2023-11-10,7,917.27,131.04,221,Books,Credit Card,Free,2203,3,1,15,6,0
+CUST0495,49,Female,98418.85,Suburban,Bachelor,Single,2023-03-30,41,841.49,20.52,4,Clothing,Credit Card,Premium,4807,0,2,0,30,0
+CUST0496,65,Female,51482.28,Suburban,High School,Married,2024-10-23,44,954.61,21.7,244,Clothing,Net Banking,Free,1465,2,4,11,23,1
+CUST0497,42,Male,,Urban,High School,Married,2024-01-04,7,1159.08,165.58,166,Electronics,Debit Card,Free,3271,8,2,29,25,0
+CUST0498,57,Male,66029.71,Suburban,High School,Divorced,2022-11-10,3,200.08,66.69,26,Groceries,Net Banking,Free,402,9,2,13,29,0
+CUST0499,62,Female,55872.05,Urban,High School,Single,2021-02-26,26,3497.11,134.5,17,Home & Garden,Debit Card,Basic,4709,4,4,18,33,0
+CUST0500,18,Male,88901.02,Urban,Bachelor,Widowed,2021-08-25,35,3561.55,101.76,216,Sports,Credit Card,Basic,2670,7,4,21,45,0
+CUST0501,33,Female,42547.01,Rural,High School,Widowed,2022-06-19,,701.67,175.42,92,Books,Debit Card,Free,1801,1,1,18,37,0
+CUST0502,56,Female,58892.15,Urban,Bachelor,Single,2022-01-01,32,5921.7,185.05,31,Sports,UPI,Enterprise,2650,2,3,8,4,0
+CUST0503,22,Female,40150.59,Suburban,Diploma,Single,2024-04-04,48,9572.42,199.43,205,Electronics,UPI,Free,176,6,0,6,4,1
+CUST0504,39,Female,28599.55,Suburban,Master,Divorced,2022-06-28,,1572.88,47.66,207,Books,Cash on Delivery,Free,4544,9,4,13,18,1
+CUST0505,46,Female,42764.62,Rural,Diploma,Widowed,2021-03-20,29,5084.67,175.33,107,Books,UPI,Enterprise,742,3,4,4,50,0
+CUST0506,20,Male,54259.26,Rural,High School,Married,2021-08-11,7,475.19,67.88,146,Sports,Debit Card,Basic,2348,8,2,17,37,0
+CUST0507,29,Female,46413.96,Urban,Bachelor,Single,2024-05-06,38,4801.18,126.35,101,Groceries,Net Banking,Basic,4402,6,3,8,27,0
+CUST0508,43,Female,41151.58,Urban,Bachelor,Married,2023-06-09,46,5107.8,111.04,318,Electronics,Cash on Delivery,Free,750,0,4,20,25,1
+CUST0509,33,Male,26873.65,Urban,High School,Married,2022-12-09,25,580.95,23.24,241,Groceries,Debit Card,Premium,868,3,3,6,41,0
+CUST0510,68,Female,53337.89,Urban,High School,Single,2022-10-05,36,6764.36,187.9,247,Electronics,Credit Card,Basic,4062,9,0,8,22,0
+CUST0511,54,Female,24905.59,Urban,Master,Married,2023-06-13,33,1125.26,34.1,163,Sports,UPI,Premium,3967,5,2,3,45,0
+CUST0512,39,Female,70201.12,Urban,Bachelor,Single,2024-05-26,6,863.28,143.88,173,Electronics,Debit Card,Free,213,5,1,24,48,0
+CUST0513,46,Female,56648.8,Suburban,Bachelor,Single,2023-11-14,39,6290.75,161.3,35,Clothing,Cash on Delivery,Basic,1617,9,0,16,29,0
+CUST0514,31,Female,25848.97,Suburban,Bachelor,Married,2021-08-25,27,4405.1,163.15,284,Books,Debit Card,Premium,2530,5,3,11,2,1
+CUST0515,45,Female,48815.82,Urban,Bachelor,Married,2023-02-28,38,1686.78,44.39,359,Home & Garden,Credit Card,Enterprise,3333,4,3,5,27,0
+CUST0516,22,Female,39956.87,Suburban,High School,Single,2024-03-26,38,3821.38,100.56,358,Sports,Cash on Delivery,Free,1597,2,0,17,32,0
+CUST0517,64,Female,61383.49,Urban,Bachelor,Married,2022-01-25,27,4571.02,169.3,21,Beauty,Net Banking,Premium,511,1,3,7,41,0
+CUST0518,66,Female,81809.01,Urban,High School,Single,2022-06-06,13,968.27,74.48,308,Home & Garden,Credit Card,Free,252,2,1,20,2,1
+CUST0519,47,Female,17496.55,Suburban,High School,Single,2021-04-01,,5105.54,104.19,163,Sports,Cash on Delivery,Basic,4133,8,1,14,4,0
+CUST0520,63,Female,57300.52,Suburban,Diploma,Single,2024-12-22,37,2556.81,69.1,97,Home & Garden,Debit Card,Free,628,2,3,2,56,0
+CUST0521,69,Male,51797.34,Suburban,Bachelor,Widowed,2023-06-13,3,310.32,103.44,307,Clothing,Debit Card,Basic,3476,2,3,1,18,1
+CUST0522,22,Female,68426.8,Urban,Master,Married,2021-01-04,41,7372.24,179.81,339,Home & Garden,Cash on Delivery,Free,986,0,1,23,41,0
+CUST0523,29,Female,59263.93,Suburban,Bachelor,Married,2023-12-01,17,1732.68,101.92,55,Electronics,Debit Card,Free,1725,1,3,22,57,0
+CUST0524,33,Male,39960.61,Suburban,Bachelor,Married,2024-01-08,43,5162.76,120.06,333,Home & Garden,Credit Card,Free,2093,2,4,8,56,1
+CUST0525,43,Female,48618.92,Suburban,High School,Widowed,2024-11-07,47,4357.64,92.72,127,Sports,Debit Card,Free,1701,1,2,7,47,0
+CUST0526,43,Male,39079.48,Suburban,High School,Single,2024-10-05,24,2467.71,102.82,193,Beauty,UPI,Enterprise,304,7,4,26,0,0
+CUST0527,65,Male,76520.14,Rural,High School,Married,2022-02-08,6,136.39,22.73,243,Beauty,Credit Card,Enterprise,4078,5,3,3,37,1
+CUST0528,38,Female,55426.23,Suburban,Master,Married,2023-01-16,37,2629.75,71.07,349,Groceries,UPI,Premium,2280,6,3,1,8,1
+CUST0529,56,Male,93023.81,Suburban,Master,Married,2023-06-03,27,2661.79,98.58,88,Books,UPI,Free,4340,0,2,13,59,0
+CUST0530,53,Female,53786.78,Rural,Bachelor,Single,2021-05-24,4,536.33,134.08,336,Home & Garden,Debit Card,Basic,2807,5,3,28,4,1
+CUST0531,50,Female,40831.86,Suburban,Bachelor,Married,2024-09-22,2,202.02,101.01,215,Beauty,UPI,Premium,2886,1,2,1,58,1
+CUST0532,47,Female,24725.71,Urban,Diploma,Single,2022-11-08,43,3474.7,80.81,92,Home & Garden,Net Banking,Enterprise,3454,5,1,1,45,0
+CUST0533,54,Male,18937.21,Suburban,High School,Married,2024-06-30,30,2695.73,89.86,303,Books,Debit Card,Basic,1024,2,2,29,41,0
+CUST0534,40,Male,23317.28,Urban,Bachelor,Married,2022-10-05,46,2926.19,63.61,235,Beauty,Debit Card,Premium,4312,6,2,26,33,0
+CUST0535,27,Female,60342.53,Urban,Bachelor,Single,2024-09-20,41,7642.77,186.41,184,Books,Credit Card,Enterprise,2975,2,4,27,36,0
+CUST0536,22,Other,65174.5,Suburban,Master,Divorced,2021-09-13,19,2164.36,113.91,38,Home & Garden,UPI,Premium,506,8,3,21,32,0
+CUST0537,53,Female,23376.19,Rural,Diploma,Single,2022-09-08,18,403.45,22.41,139,Sports,Net Banking,Free,4856,2,1,6,24,0
+CUST0538,51,Male,72900.77,Rural,High School,Divorced,2023-11-05,47,1104.52,23.5,195,Home & Garden,Debit Card,Free,2951,6,0,11,41,0
+CUST0539,69,Female,,Urban,PhD,Married,2022-09-26,10,1951.33,195.13,15,Books,Debit Card,Basic,1053,3,2,5,28,0
+CUST0540,48,Female,57935.86,Suburban,Master,Single,2024-09-27,39,2334.59,59.86,257,Sports,Debit Card,Basic,2674,7,0,17,57,0
+CUST0541,27,Female,87244.41,Urban,High School,Single,2023-04-17,2,330.02,165.01,135,Sports,UPI,Free,2567,1,3,3,24,1
+CUST0542,36,Male,72936.79,Rural,Bachelor,Widowed,2022-10-31,22,670.77,30.49,1,Groceries,Credit Card,Free,1904,7,2,18,53,0
+CUST0543,49,Female,49629.39,Rural,Bachelor,Single,2023-04-05,6,1114.86,185.81,49,Beauty,Net Banking,Premium,4370,8,0,26,58,0
+CUST0544,18,Female,37176.16,Suburban,Diploma,Single,2024-11-28,22,3902.69,177.4,96,Electronics,Credit Card,Basic,4587,7,4,12,8,0
+CUST0545,22,Other,15000.0,Suburban,High School,Single,2022-08-29,6,736.78,122.8,201,Sports,UPI,Free,4922,5,0,19,2,1
+CUST0546,62,Male,40616.93,Suburban,Master,Married,2024-02-10,45,972.89,21.62,26,Books,Debit Card,Basic,2894,9,4,20,14,0
+CUST0547,21,Female,50777.4,Suburban,Bachelor,Married,2021-09-18,33,2191.4,66.41,343,,UPI,Basic,1100,0,1,22,3,0
+CUST0548,33,Female,35256.41,Urban,Master,Single,2022-01-28,41,3822.35,93.23,235,Clothing,Credit Card,Premium,3661,6,3,29,44,0
+CUST0549,41,Male,52374.86,Urban,Bachelor,Single,2023-05-12,18,1850.61,102.81,349,Home & Garden,UPI,Free,1636,0,0,24,37,0
+CUST0550,33,Female,56537.04,Suburban,Bachelor,Single,2024-09-23,,588.66,73.58,244,Books,Credit Card,Premium,1455,6,2,26,19,0
+CUST0551,19,Female,50502.88,Suburban,Master,Single,2023-02-16,47,1218.74,25.93,358,Clothing,Credit Card,Basic,3613,1,3,1,48,1
+CUST0552,66,Male,41999.95,Urban,Master,Married,2024-10-19,17,2145.79,126.22,327,Books,Debit Card,Free,38,7,0,7,22,0
+CUST0553,45,Male,58373.09,Rural,PhD,Married,2021-12-23,40,4573.91,114.35,351,Home & Garden,UPI,Premium,3084,1,2,18,36,0
+CUST0554,49,Female,,Urban,High School,Single,2024-06-14,47,3334.19,70.94,51,Groceries,Credit Card,Free,4239,2,2,8,46,0
+CUST0555,44,Male,33192.02,Suburban,Master,Married,2024-03-11,,1180.77,26.84,81,,Credit Card,Free,2731,2,2,25,7,0
+CUST0556,37,Female,83218.65,Suburban,High School,Married,2022-09-09,41,8160.11,199.03,36,Sports,Net Banking,Basic,2415,0,2,27,56,0
+CUST0557,41,Male,53028.24,Suburban,Bachelor,Widowed,2023-04-12,24,2562.18,106.76,67,Electronics,Net Banking,Free,758,4,0,3,36,0
+CUST0558,29,Female,55376.99,Suburban,Bachelor,Widowed,2024-01-28,13,2029.05,156.08,129,Sports,Credit Card,Free,4342,4,1,15,55,0
+CUST0559,67,Male,69164.29,Urban,Bachelor,Divorced,2021-01-01,43,4360.91,101.42,155,Home & Garden,UPI,Premium,3116,9,4,18,44,0
+CUST0560,52,Female,59664.32,Urban,Bachelor,Single,2022-09-15,24,666.5,27.77,245,Books,Debit Card,Free,764,4,4,9,32,1
+CUST0561,50,Other,74062.73,Suburban,Diploma,Single,2022-08-11,18,1363.11,75.73,111,Electronics,UPI,Enterprise,2422,8,4,5,32,0
+CUST0562,50,Other,60742.48,Suburban,High School,Single,2022-03-07,38,2949.55,77.62,168,Sports,Net Banking,Basic,1314,5,1,15,6,0
+CUST0563,68,Female,42751.25,Urban,Master,Single,2023-05-31,14,2392.65,170.9,142,Electronics,Credit Card,Free,4302,5,2,9,21,0
+CUST0564,60,Male,62230.07,Suburban,Bachelor,Married,2024-04-02,15,2066.42,137.76,356,,Net Banking,Free,3995,2,2,12,4,1
+CUST0565,54,Female,32125.48,Urban,High School,Married,2024-05-27,26,1809.01,69.58,197,Groceries,Debit Card,Basic,4029,4,3,8,45,0
+CUST0566,29,Male,57171.19,Suburban,High School,Divorced,2024-09-02,39,7573.53,194.19,109,Groceries,UPI,Basic,3693,9,4,6,14,0
+CUST0567,20,Male,54335.4,Suburban,Diploma,Divorced,2022-10-22,9,700.9,77.88,79,Books,UPI,Free,3185,6,4,3,20,0
+CUST0568,18,Male,50837.66,Urban,PhD,Married,2023-08-11,3,599.05,199.68,161,Sports,Cash on Delivery,Free,2866,2,2,18,24,0
+CUST0569,50,Female,52429.25,Urban,Diploma,Married,2023-06-24,18,3587.57,199.31,19,Clothing,Credit Card,Premium,1317,1,4,25,16,0
+CUST0570,57,Female,17363.02,Suburban,Diploma,Single,2023-06-25,27,1469.28,54.42,127,Home & Garden,Credit Card,Free,700,4,2,3,55,0
+CUST0571,27,Female,,Suburban,High School,Single,2024-10-15,20,1525.87,76.29,205,Sports,Credit Card,Premium,4383,2,2,18,49,0
+CUST0572,60,Male,56856.9,Suburban,Bachelor,Married,2022-03-14,46,4944.45,107.49,29,Sports,Cash on Delivery,Basic,2201,4,2,27,6,0
+CUST0573,61,Male,58197.13,Suburban,Master,Single,2023-11-13,13,1814.0,139.54,207,Groceries,UPI,Basic,1593,8,0,18,53,0
+CUST0574,46,Other,34446.5,Suburban,Bachelor,Married,2023-08-28,32,3681.55,115.05,280,Books,UPI,Free,3987,9,0,11,57,0
+CUST0575,30,Male,80314.16,Rural,Bachelor,Single,2021-12-14,47,9141.47,194.5,151,Electronics,Credit Card,Free,4945,0,0,29,49,0
+CUST0576,29,Male,37676.5,Suburban,Bachelor,Married,2024-09-11,9,1352.86,150.32,240,Home & Garden,Net Banking,Premium,4145,3,0,12,59,0
+CUST0577,48,Male,74389.14,Urban,Bachelor,Married,2021-06-23,18,1047.03,58.17,266,Electronics,Net Banking,Free,1230,9,1,24,18,0
+CUST0578,63,Female,63543.89,Urban,Bachelor,Single,2022-08-05,29,1128.61,38.92,182,Beauty,UPI,Free,2612,4,3,3,51,0
+CUST0579,19,Female,42075.45,Urban,High School,Divorced,2023-11-22,21,3022.16,143.91,105,Beauty,Debit Card,Basic,3137,1,3,24,6,0
+CUST0580,68,Male,90506.22,Suburban,Bachelor,Single,2024-09-21,2,97.04,48.52,236,Home & Garden,Credit Card,Free,1908,1,2,27,39,1
+CUST0581,67,Male,31127.26,Urban,Bachelor,Married,2024-07-20,36,5824.15,161.78,173,Books,UPI,Basic,1790,0,4,9,44,0
+CUST0582,52,Female,73383.08,Rural,Bachelor,Married,2024-06-22,40,3039.46,75.99,158,Clothing,UPI,Premium,2928,7,0,20,58,0
+CUST0583,40,Female,75011.65,Suburban,High School,Married,2022-11-18,17,1340.29,78.84,172,Beauty,Credit Card,Basic,1088,1,3,6,49,0
+CUST0584,34,Male,41587.6,Suburban,Master,Widowed,2021-07-11,10,219.44,21.94,311,,UPI,Enterprise,2381,2,3,29,23,0
+CUST0585,43,Female,82849.31,Urban,High School,Single,2022-04-27,47,6870.56,146.18,157,Clothing,Credit Card,Premium,4127,1,0,4,10,0
+CUST0586,25,Male,49999.07,Urban,Bachelor,Married,2024-10-09,1,40.39,40.39,258,Sports,Net Banking,Free,4963,3,1,16,40,1
+CUST0587,46,Male,60773.87,Urban,Master,Married,2022-09-28,11,1750.3,159.12,164,Beauty,Debit Card,Free,2945,0,1,17,54,0
+CUST0588,43,Female,60206.44,Urban,Bachelor,Divorced,2022-04-06,5,542.68,108.54,147,Groceries,Credit Card,Basic,3569,2,3,10,0,0
+CUST0589,27,Male,52313.83,Urban,Bachelor,Single,2022-02-12,42,6769.16,161.17,154,Sports,Debit Card,Basic,1165,4,1,14,53,0
+CUST0590,43,Female,71216.17,Suburban,Master,Married,2021-10-29,39,4879.16,125.11,38,Clothing,Debit Card,Free,600,9,0,20,31,0
+CUST0591,51,Male,70869.77,Rural,Bachelor,Married,2021-02-20,43,1498.03,34.84,131,Home & Garden,Credit Card,Enterprise,2025,0,3,21,39,0
+CUST0592,68,Male,20029.36,Rural,Master,Single,2021-04-05,28,4418.89,157.82,358,Sports,Net Banking,Basic,1584,3,0,6,52,0
+CUST0593,58,Other,81086.8,Suburban,Master,Married,2022-05-17,29,944.35,32.56,255,Electronics,Credit Card,Free,987,5,1,17,43,0
+CUST0594,24,Male,21750.16,Urban,Bachelor,Single,2023-09-01,1,106.17,106.17,208,Home & Garden,Debit Card,Basic,1965,3,0,25,1,1
+CUST0595,21,Female,75650.92,Rural,Bachelor,Married,2024-06-05,8,408.18,51.02,95,Home & Garden,Credit Card,Free,1439,6,1,24,14,0
+CUST0596,67,Male,77534.1,Rural,High School,Divorced,2021-05-30,46,7149.34,155.42,348,Clothing,Credit Card,Premium,4615,6,1,5,20,0
+CUST0597,62,Male,33180.67,Urban,Bachelor,Married,2023-07-22,1,184.09,184.09,327,Clothing,Credit Card,Basic,868,5,0,17,23,1
+CUST0598,28,Male,46783.71,Suburban,Bachelor,Married,2023-04-29,28,3352.8,119.74,171,Groceries,Credit Card,Free,2063,8,1,15,49,0
+CUST0599,46,Female,32885.91,Urban,Bachelor,Married,2024-07-13,32,3676.37,114.89,250,Groceries,UPI,Free,1129,1,2,1,16,1
+CUST0600,53,Male,50701.58,Suburban,Bachelor,Single,2024-03-24,9,1417.62,157.51,190,Electronics,Credit Card,Premium,4378,9,0,18,46,0
+CUST0601,42,Female,48839.31,Rural,Bachelor,Single,2022-02-03,33,690.17,20.91,199,Home & Garden,UPI,Basic,4456,7,2,0,51,0
+CUST0602,38,Male,70593.21,Urban,High School,Married,2024-11-27,43,7963.45,185.2,221,Books,Credit Card,Enterprise,3729,7,0,24,51,0
+CUST0603,53,Other,81206.17,Rural,Bachelor,Single,2023-02-26,,388.79,55.54,24,Electronics,Credit Card,Free,1934,9,1,29,8,0
+CUST0604,27,Male,82913.68,Suburban,Bachelor,Single,2023-10-10,36,7097.09,197.14,244,Electronics,Debit Card,Free,1076,3,1,25,34,0
+CUST0605,54,Female,43756.64,Rural,Master,Married,2023-03-30,32,4880.82,152.53,324,Books,Net Banking,Free,1639,5,3,10,19,1
+CUST0606,26,Female,50815.56,Urban,High School,Single,2022-05-15,46,7330.8,159.37,128,Books,UPI,Basic,1392,5,3,19,18,0
+CUST0607,41,Female,21331.24,Suburban,Bachelor,Single,2021-10-30,5,690.58,138.12,93,Books,Net Banking,Free,30,4,2,4,17,0
+CUST0608,52,Female,38882.6,Urban,Diploma,Married,2024-09-05,43,4510.67,104.9,300,Clothing,Credit Card,Free,703,0,1,15,19,0
+CUST0609,66,Female,74297.03,Urban,High School,Single,2024-11-09,39,4792.83,122.89,133,Electronics,Net Banking,Basic,868,2,3,22,29,0
+CUST0610,52,Female,87311.66,Urban,Bachelor,Divorced,2021-01-12,44,1247.51,28.35,55,Electronics,Credit Card,Basic,232,6,1,0,39,0
+CUST0611,65,Male,30313.02,Rural,High School,Divorced,2021-08-07,18,2381.63,132.31,158,Sports,Credit Card,Free,950,7,0,18,0,0
+CUST0612,53,Male,43150.71,Suburban,Bachelor,Married,2023-05-21,31,4113.63,132.7,29,Books,UPI,Basic,58,1,3,13,23,0
+CUST0613,35,Female,54471.88,Rural,Bachelor,Single,2022-03-25,26,4690.82,180.42,211,Books,Debit Card,Premium,2818,2,2,2,23,0
+CUST0614,66,Female,60603.22,Rural,Bachelor,Married,2021-12-27,0,0.0,0.0,154,Groceries,Cash on Delivery,Free,3600,3,3,1,46,1
+CUST0615,56,Female,38807.93,Urban,Bachelor,Divorced,2024-11-26,42,1423.21,33.89,293,Groceries,Credit Card,Free,3149,4,1,23,18,0
+CUST0616,49,Female,63481.22,Urban,PhD,Married,2023-11-27,32,2403.69,75.12,222,Home & Garden,Cash on Delivery,Free,301,2,4,4,29,1
+CUST0617,41,Male,45523.21,Urban,High School,Single,2023-08-10,39,5382.52,138.01,115,Groceries,UPI,Premium,2850,4,4,16,25,0
+CUST0618,40,Male,54710.95,Urban,High School,Married,2021-04-13,31,1955.06,63.07,158,Beauty,UPI,Premium,2944,7,1,27,41,0
+CUST0619,49,Female,65925.68,Urban,PhD,Divorced,2024-02-16,4,281.98,70.5,259,Home & Garden,Credit Card,Free,1923,7,0,,43,1
+CUST0620,54,Male,55128.45,Urban,Bachelor,Married,2022-05-26,16,2682.95,167.68,251,Books,Credit Card,Free,316,1,3,0,59,1
+CUST0621,29,Male,46272.28,Urban,PhD,Married,2021-09-06,,876.24,125.18,122,Sports,Cash on Delivery,Premium,1888,5,4,14,37,0
+CUST0622,66,Female,52807.8,Urban,Bachelor,Married,2023-07-24,41,4572.93,111.53,299,Groceries,Debit Card,Enterprise,2715,3,0,21,28,0
+CUST0623,30,Male,53232.74,Urban,Master,Married,2021-10-01,33,2551.6,77.32,263,Sports,UPI,Basic,4785,8,1,8,12,0
+CUST0624,40,Female,47599.78,Urban,Bachelor,Single,2023-08-10,8,1212.54,151.57,49,Groceries,Cash on Delivery,Enterprise,1881,9,0,26,3,0
+CUST0625,42,Male,,Rural,Master,Married,2024-09-29,22,1579.37,71.79,329,Groceries,Credit Card,Basic,3898,1,1,22,44,0
+CUST0626,52,Female,,Suburban,Diploma,Single,2023-12-24,34,5190.83,152.67,297,Sports,UPI,Premium,4113,7,3,4,16,1
+CUST0627,58,Male,66218.39,Rural,Bachelor,Married,2024-02-19,49,1598.3,32.62,362,Electronics,UPI,Free,1178,0,0,,32,0
+CUST0628,47,Male,49090.39,Urban,High School,Single,2024-05-04,6,1053.7,175.62,77,Electronics,Credit Card,Basic,3855,5,3,12,4,0
+CUST0629,34,Male,68939.09,Urban,Bachelor,Married,2022-10-12,14,1538.91,109.92,127,,Credit Card,Free,4873,9,0,18,27,0
+CUST0630,66,Male,48323.61,Suburban,High School,Single,2023-06-26,19,1879.7,98.93,197,Beauty,Debit Card,Premium,4455,0,1,27,23,0
+CUST0631,37,Male,78462.49,Urban,High School,Married,2024-06-08,49,6369.23,129.98,221,Electronics,Debit Card,Enterprise,331,1,1,27,16,0
+CUST0632,65,Male,62392.84,Urban,Bachelor,Married,2023-10-31,24,3176.51,132.35,91,Groceries,UPI,Basic,527,2,0,23,49,0
+CUST0633,42,Female,52853.96,Urban,Bachelor,Single,2023-05-24,2,87.53,43.76,8,Books,Credit Card,Free,2059,8,1,9,38,0
+CUST0634,39,Male,63954.34,Urban,Bachelor,Single,2024-01-28,45,7025.49,156.12,32,Clothing,Cash on Delivery,Free,1098,4,2,19,47,0
+CUST0635,30,Female,23582.48,Urban,Bachelor,Single,2023-07-03,23,1602.34,69.67,320,Sports,Credit Card,Free,211,9,2,24,39,0
+CUST0636,36,Female,32464.65,Urban,Bachelor,Divorced,2021-11-22,33,6035.47,182.89,269,Books,UPI,Free,1714,9,3,20,43,1
+CUST0637,66,Female,31121.5,Suburban,High School,Married,2023-08-31,45,7524.59,167.21,191,Clothing,UPI,Basic,2688,1,2,13,45,0
+CUST0638,53,Male,57858.86,Urban,High School,Married,2023-07-11,21,1728.89,82.33,349,Books,Credit Card,Enterprise,2330,9,2,21,50,0
+CUST0639,29,Female,89650.3,Urban,High School,Single,2022-06-15,10,1653.93,165.39,163,Beauty,Credit Card,Free,3266,4,4,20,10,0
+CUST0640,58,Male,99626.0,Suburban,Bachelor,Married,2022-05-22,47,3955.06,84.15,61,Clothing,Net Banking,Free,1032,4,4,25,11,0
+CUST0641,36,Male,67761.02,Urban,High School,Divorced,2024-07-29,7,267.19,38.17,264,Home & Garden,Net Banking,Basic,1332,0,4,11,12,0
+CUST0642,29,Other,65016.89,Urban,Bachelor,Divorced,2022-07-22,38,7339.32,193.14,285,Electronics,Credit Card,Free,1840,2,4,10,7,1
+CUST0643,26,Male,18978.85,Rural,Bachelor,Married,2023-12-04,42,5773.67,137.47,95,,Debit Card,Premium,4686,4,1,22,0,0
+CUST0644,24,Female,,Urban,Master,Single,2023-09-20,34,3471.33,102.1,41,Books,Debit Card,Free,2138,8,3,6,8,0
+CUST0645,45,Female,39244.32,Urban,High School,Single,2024-07-07,48,4396.76,91.6,149,Groceries,Credit Card,Free,4551,9,3,16,27,0
+CUST0646,31,Female,42583.05,Urban,Bachelor,Single,2022-05-05,45,3530.11,78.45,204,Electronics,UPI,Free,4091,0,2,17,1,1
+CUST0647,48,Female,51637.12,Urban,Master,Single,2022-07-17,37,7276.44,196.66,267,Electronics,Net Banking,Free,443,7,3,6,13,1
+CUST0648,69,Male,,Suburban,Master,Single,2023-06-20,7,309.78,44.25,2,Clothing,Debit Card,Basic,4174,0,2,23,12,0
+CUST0649,36,Male,15414.0,Suburban,Diploma,Single,2021-06-08,36,2759.94,76.67,178,Home & Garden,Cash on Delivery,Free,1498,8,3,19,47,0
+CUST0650,64,Female,69958.21,Urban,High School,Married,2022-08-09,26,2792.13,107.39,194,Electronics,Credit Card,Basic,926,5,0,5,1,0
+CUST0651,33,Male,33545.14,Suburban,High School,Divorced,2022-04-26,27,2863.08,106.04,336,Books,UPI,Basic,622,0,0,10,3,0
+CUST0652,22,Male,59784.94,Suburban,PhD,Married,2022-07-11,39,4088.99,104.85,196,Books,Debit Card,Free,1479,7,3,11,11,0
+CUST0653,52,Male,96481.65,Urban,Bachelor,Divorced,2022-11-19,33,1704.16,51.64,343,Sports,Debit Card,Free,3037,4,1,25,47,0
+CUST0654,29,Male,36612.31,Suburban,Bachelor,Married,2022-10-17,31,1428.72,46.09,249,Sports,Debit Card,Basic,3385,6,2,15,9,0
+CUST0655,42,Male,15000.0,Urban,Master,Single,2024-01-12,14,922.01,65.86,212,Electronics,Credit Card,Basic,3318,6,3,18,2,1
+CUST0656,69,Male,49279.92,Urban,Master,Married,2021-06-15,43,7938.43,184.61,153,Clothing,UPI,Enterprise,233,6,2,22,3,0
+CUST0657,38,Female,77019.19,Urban,Diploma,Single,2021-10-11,16,645.59,40.35,158,Clothing,UPI,Free,1617,5,4,26,5,0
+CUST0658,53,Female,94166.95,Urban,Diploma,Married,2021-11-05,32,5002.77,156.34,362,Groceries,Credit Card,Free,2691,7,3,18,22,1
+CUST0659,40,Female,30409.01,Urban,Master,Single,2022-04-19,,7192.5,156.36,139,Beauty,Net Banking,Free,2030,8,1,10,4,0
+CUST0660,33,Male,64933.98,Suburban,Bachelor,Widowed,2023-02-24,45,7459.14,165.76,221,,Debit Card,Basic,386,1,4,15,49,0
+CUST0661,56,Male,45693.79,Urban,PhD,Single,2024-11-22,15,2693.86,179.59,273,Beauty,UPI,Basic,1634,6,3,22,2,1
+CUST0662,62,Male,52881.03,Urban,High School,Single,2021-11-09,28,1885.7,67.35,154,Home & Garden,Credit Card,Premium,4133,1,0,27,9,0
+CUST0663,59,Female,107886.87,Urban,High School,Divorced,2024-12-17,8,483.37,60.42,249,Clothing,Credit Card,Basic,1184,5,3,26,42,0
+CUST0664,56,Female,24940.59,Suburban,PhD,Single,2022-03-15,32,3321.31,103.79,279,Groceries,Debit Card,Free,1967,1,0,11,18,0
+CUST0665,31,Male,60074.79,Suburban,Bachelor,Married,2021-05-12,48,3250.37,67.72,304,Sports,UPI,Basic,240,9,0,26,13,0
+CUST0666,48,Female,64353.86,Suburban,High School,Married,2023-04-30,28,4260.92,152.18,276,Books,UPI,Enterprise,561,5,3,7,20,0
+CUST0667,22,Male,76715.73,Suburban,High School,Divorced,2023-04-15,12,1613.63,134.47,2,,Debit Card,Free,1999,1,3,2,59,0
+CUST0668,52,Female,56959.66,Rural,PhD,Widowed,2022-11-09,20,3549.96,177.5,88,Sports,Credit Card,Basic,4901,0,0,1,42,0
+CUST0669,40,Female,61161.01,Urban,Bachelor,Widowed,2024-01-17,20,697.86,34.89,287,,Debit Card,Enterprise,1929,6,2,27,27,0
+CUST0670,46,Female,47167.03,Suburban,Master,Single,2023-08-13,4,738.86,184.72,130,,UPI,Premium,4900,2,4,5,20,0
+CUST0671,60,Female,60382.54,Suburban,High School,Divorced,2023-05-02,9,655.22,72.8,78,Home & Garden,UPI,Premium,2779,3,1,15,35,0
+CUST0672,28,Female,48136.15,Rural,Master,Married,2021-05-08,5,541.62,108.32,260,Groceries,Credit Card,Free,1675,5,3,19,23,1
+CUST0673,35,Male,,Rural,Master,Married,2022-02-28,12,1187.4,98.95,241,Home & Garden,Credit Card,Basic,2515,4,4,23,53,0
+CUST0674,64,Female,47607.79,Urban,Bachelor,Single,2023-05-11,0,0.0,0.0,141,Electronics,Net Banking,Free,1677,3,4,28,37,1
+CUST0675,29,Male,62542.01,Urban,Bachelor,Married,2023-03-09,19,1817.54,95.66,228,Groceries,Credit Card,Basic,4141,8,2,14,16,0
+CUST0676,26,Female,54414.74,Urban,High School,Widowed,2024-04-11,46,8732.62,189.84,163,Groceries,Credit Card,Free,3746,5,4,13,21,0
+CUST0677,27,Female,77521.01,Suburban,Diploma,Divorced,2024-11-25,45,8210.52,182.46,236,Clothing,Credit Card,Premium,3356,5,3,1,18,1
+CUST0678,61,Female,53972.13,Urban,Bachelor,Married,2021-02-10,7,1238.92,176.99,128,Home & Garden,Debit Card,Premium,1651,1,4,19,44,0
+CUST0679,34,Male,19539.35,Urban,Diploma,Single,2024-03-25,9,295.44,32.83,200,Home & Garden,Debit Card,Basic,4177,5,3,17,53,0
+CUST0680,55,Female,80238.43,Suburban,Bachelor,Married,2023-02-19,8,1390.13,173.77,31,Clothing,UPI,Free,3841,6,3,13,9,0
+CUST0681,24,Female,,Urban,Master,Divorced,2023-09-04,48,7713.33,160.69,138,Sports,Credit Card,Free,2441,7,0,17,10,0
+CUST0682,63,Female,41924.67,Rural,Master,Married,2021-01-13,40,1545.29,38.63,21,,UPI,Premium,4885,7,2,1,37,0
+CUST0683,30,Male,43086.77,Urban,Master,Married,2022-12-22,2,78.67,39.34,234,Home & Garden,Credit Card,Basic,594,8,1,0,1,1
+CUST0684,57,Male,82488.76,Urban,Diploma,Single,2022-09-04,10,382.09,38.21,202,Clothing,Net Banking,Premium,2612,9,0,19,32,0
+CUST0685,59,Male,15000.0,Urban,Bachelor,Married,2023-03-10,11,242.44,22.04,279,Books,UPI,Free,4096,2,1,1,42,1
+CUST0686,26,Male,117754.97,Suburban,High School,Married,2023-05-09,9,1068.79,118.75,131,Groceries,UPI,Basic,1496,9,3,8,30,0
+CUST0687,67,Female,76121.14,Urban,Master,Divorced,2024-01-08,24,4685.06,195.21,148,Beauty,Credit Card,Premium,3555,6,0,8,47,0
+CUST0688,44,Male,59464.78,Urban,Master,Married,2024-01-24,48,4750.24,98.96,29,Books,Credit Card,Basic,4861,6,4,15,34,0
+CUST0689,19,Other,53902.12,Rural,Bachelor,Single,2024-05-20,48,5632.14,117.34,361,Clothing,Debit Card,Basic,4766,0,4,10,36,0
+CUST0690,22,Male,60711.08,Urban,High School,Married,2022-03-28,24,4661.63,194.23,308,Beauty,UPI,Premium,3358,7,1,26,46,0
+CUST0691,46,Male,65422.45,Suburban,Bachelor,Single,2023-09-27,10,659.33,65.93,162,Sports,Credit Card,Free,1601,3,3,22,46,0
+CUST0692,54,Female,67904.31,Suburban,Bachelor,Widowed,2022-03-26,35,6108.36,174.52,357,Electronics,Cash on Delivery,Free,914,4,1,5,35,0
+CUST0693,55,Female,66112.09,Urban,Bachelor,Married,2022-07-13,38,4497.31,118.35,340,,Cash on Delivery,Basic,1844,5,2,11,22,0
+CUST0694,36,Female,56791.61,Suburban,Bachelor,Married,2023-06-12,25,3062.64,122.51,61,Sports,Debit Card,Free,1995,2,4,2,35,0
+CUST0695,25,Female,51053.23,Urban,Master,Married,2023-09-22,13,1063.03,81.77,125,Beauty,Cash on Delivery,Premium,94,4,0,,39,0
+CUST0696,65,Female,51974.53,Suburban,High School,Married,2021-03-01,38,4601.24,121.09,71,Groceries,Credit Card,Premium,492,9,0,11,38,0
+CUST0697,62,Male,,Urban,Bachelor,Married,2023-03-08,39,1293.46,33.17,326,Groceries,Credit Card,Premium,3069,4,0,29,25,0
+CUST0698,18,Other,77675.4,Suburban,Bachelor,Married,2022-11-20,0,0.0,0.0,364,Groceries,Credit Card,Basic,149,0,4,22,24,1
+CUST0699,39,Other,66871.13,Urban,High School,Single,2024-10-01,,213.73,71.24,243,Groceries,UPI,Free,1046,2,3,0,16,1
+CUST0700,69,Female,15000.0,Suburban,Master,Single,2024-10-22,29,5213.32,179.77,249,Clothing,Credit Card,Free,2803,2,4,8,14,1
+CUST0701,34,Male,68118.02,Urban,Diploma,Single,2023-04-09,11,948.34,86.21,221,Groceries,Cash on Delivery,Premium,398,0,4,19,36,0
+CUST0702,24,Female,58894.72,Urban,Bachelor,Married,2021-12-05,34,1554.08,45.71,21,Books,Credit Card,Free,4950,6,0,21,44,0
+CUST0703,42,Male,54625.82,Urban,Master,Single,2023-08-16,12,1743.1,145.26,82,Groceries,Debit Card,Basic,4476,0,4,5,3,0
+CUST0704,62,Male,47229.63,Urban,PhD,Married,2021-09-19,30,1488.72,49.62,344,Books,Net Banking,Premium,551,6,0,10,21,0
+CUST0705,21,Male,77482.25,Suburban,Master,Divorced,2024-06-28,37,5759.51,155.66,10,Clothing,Credit Card,Free,294,3,3,2,16,0
+CUST0706,53,Male,73950.53,Urban,High School,Divorced,2023-12-30,42,8158.93,194.26,12,Groceries,Credit Card,Free,1143,8,2,3,21,0
+CUST0707,23,Female,39542.45,Rural,Diploma,Married,2021-02-25,22,3527.03,160.32,263,Sports,UPI,Basic,455,6,0,28,16,0
+CUST0708,48,Female,63141.05,Rural,Bachelor,Married,2023-03-18,3,72.12,24.04,145,Sports,Credit Card,Premium,1553,4,1,26,13,0
+CUST0709,36,Female,35566.87,Suburban,Bachelor,Single,2024-04-27,15,1919.69,127.98,192,Home & Garden,Credit Card,Free,168,6,2,9,13,0
+CUST0710,61,Male,27407.64,Urban,High School,Married,2024-03-01,6,871.04,145.17,250,Sports,Credit Card,Enterprise,4805,8,3,18,16,0
+CUST0711,56,Male,42465.66,Urban,Bachelor,Divorced,2024-09-19,21,3540.23,168.58,114,Electronics,Debit Card,Basic,1946,9,2,28,7,0
+CUST0712,44,Male,72247.87,Suburban,High School,Single,2021-02-25,28,842.25,30.08,26,Electronics,Cash on Delivery,Enterprise,253,5,0,5,33,0
+CUST0713,27,Other,74062.5,Urban,High School,Married,2021-06-21,,1064.19,106.42,271,Electronics,Net Banking,Free,2376,0,3,0,25,1
+CUST0714,43,Male,65261.71,Urban,Bachelor,Divorced,2024-08-09,32,3723.74,116.37,33,Clothing,Credit Card,Free,1320,5,1,7,44,0
+CUST0715,36,Female,69501.92,Suburban,Master,Divorced,2023-05-28,28,1412.39,50.44,62,Sports,Debit Card,Premium,2883,0,0,7,29,0
+CUST0716,56,Female,65323.57,Suburban,PhD,Single,2021-10-05,38,2965.56,78.04,229,Books,Debit Card,Premium,3607,3,0,,21,0
+CUST0717,20,Male,42170.37,Suburban,Bachelor,Married,2023-08-04,11,1091.64,99.24,303,Electronics,Cash on Delivery,Basic,2125,7,3,5,15,0
+CUST0718,62,Female,63638.45,Urban,PhD,Single,2022-01-08,,1019.87,169.98,95,Home & Garden,Credit Card,Premium,3496,4,3,16,29,0
+CUST0719,30,Female,71008.19,Suburban,PhD,Single,2021-04-13,38,7117.15,187.29,35,Clothing,Debit Card,Premium,2240,4,2,18,15,0
+CUST0720,67,Female,,Urban,Master,Divorced,2022-06-17,41,5457.76,133.12,193,Home & Garden,UPI,Free,400,9,1,0,37,0
+CUST0721,45,Female,78778.27,Urban,High School,Divorced,2023-02-16,47,4281.24,91.09,76,Sports,Cash on Delivery,Basic,2156,7,2,14,53,0
+CUST0722,37,Male,69166.08,Rural,Master,Married,2022-11-02,25,1643.14,65.73,249,Groceries,Credit Card,Premium,2376,7,2,12,23,0
+CUST0723,45,Male,62028.96,Urban,Diploma,Single,2022-03-10,39,7674.59,196.78,83,Home & Garden,Credit Card,Free,362,0,0,20,35,0
+CUST0724,25,Female,76403.0,Urban,Master,Divorced,2023-07-21,8,1575.55,196.94,25,Groceries,Credit Card,Free,3938,4,3,2,34,0
+CUST0725,58,Female,54469.57,Urban,Bachelor,Married,2022-11-01,40,7459.83,186.5,57,Clothing,Credit Card,Premium,3851,4,0,29,5,0
+CUST0726,56,Male,37362.51,Rural,Bachelor,Single,2022-11-23,33,5326.87,161.42,32,Home & Garden,UPI,Free,3412,7,1,1,3,0
+CUST0727,18,Female,,Suburban,Bachelor,Married,2023-02-16,44,3460.17,78.64,319,Home & Garden,UPI,Free,2306,0,2,2,17,1
+CUST0728,20,Female,40101.95,Suburban,Bachelor,Single,2022-07-24,12,2004.72,167.06,12,Beauty,UPI,Enterprise,84,6,1,,5,0
+CUST0729,30,Female,41496.43,Suburban,High School,Married,2023-05-14,35,3275.4,93.58,319,Clothing,Credit Card,Basic,1824,6,3,26,25,0
+CUST0730,45,Male,52109.63,Urban,Bachelor,Married,2022-06-01,24,1891.66,78.82,333,Clothing,Credit Card,Premium,3885,8,3,15,36,0
+CUST0731,66,Female,,Urban,Master,Single,2021-06-17,23,3543.74,154.08,92,Electronics,Credit Card,Premium,307,1,4,23,26,0
+CUST0732,42,Female,48840.77,Urban,PhD,Single,2023-08-22,43,1476.52,34.34,1,Sports,Credit Card,Free,4357,2,1,12,40,0
+CUST0733,50,Male,,Urban,High School,Single,2021-02-09,16,459.86,28.74,326,Home & Garden,Net Banking,Free,1921,3,0,18,10,0
+CUST0734,55,Male,59265.87,Urban,Diploma,Single,2024-01-10,1,100.63,100.63,136,Home & Garden,Credit Card,Free,630,0,1,26,37,0
+CUST0735,23,Other,55024.11,Rural,Bachelor,Married,2021-04-17,12,1202.58,100.21,196,Books,Credit Card,Free,4775,6,2,17,15,0
+CUST0736,61,Male,38658.23,Urban,Master,Divorced,2022-12-18,30,5436.48,181.22,133,Clothing,Debit Card,Basic,4960,9,3,20,18,0
+CUST0737,62,Female,68184.91,Urban,Master,Single,2022-04-05,28,1195.81,42.71,86,Clothing,Debit Card,Basic,2371,2,3,11,42,0
+CUST0738,49,Female,73751.4,Urban,Master,Single,2024-08-24,49,2067.36,42.19,295,Sports,Debit Card,Basic,3300,2,1,27,52,0
+CUST0739,62,Male,22848.8,Urban,Diploma,Married,2021-05-21,27,1256.62,46.54,279,,Net Banking,Free,3667,2,1,28,14,0
+CUST0740,64,Female,39745.5,Rural,Bachelor,Divorced,2024-08-27,26,659.17,25.35,324,Groceries,Credit Card,Free,726,7,1,11,25,0
+CUST0741,38,Male,39617.15,Urban,PhD,Single,2021-03-24,14,460.76,32.91,180,Groceries,UPI,Basic,1648,8,2,0,55,0
+CUST0742,33,Female,36201.94,Urban,High School,Single,2021-03-05,30,4163.3,138.78,4,,Debit Card,Basic,4312,9,2,19,40,0
+CUST0743,38,Male,71589.5,Suburban,Master,Married,2022-05-22,39,3809.72,97.69,126,Groceries,Debit Card,Free,1269,1,0,7,55,0
+CUST0744,28,Female,51123.48,Urban,Master,Single,2022-02-13,14,2204.28,157.45,175,Groceries,Cash on Delivery,Basic,4543,9,1,16,30,0
+CUST0745,54,Male,49709.7,Urban,Master,Single,2021-02-11,32,6357.36,198.67,251,Sports,Credit Card,Free,318,9,0,20,18,0
+CUST0746,53,Male,15000.0,Urban,Bachelor,Married,2024-06-26,19,2633.9,138.63,21,Home & Garden,UPI,Free,3475,0,4,27,56,0
+CUST0747,52,Other,67708.36,Suburban,PhD,Married,2021-11-09,41,1192.36,29.08,105,Groceries,Credit Card,Premium,2778,8,2,19,50,0
+CUST0748,36,Male,30214.83,Rural,High School,Married,2022-05-04,11,427.03,38.82,66,Beauty,Debit Card,Free,3058,5,3,21,23,0
+CUST0749,37,Female,56198.65,Suburban,High School,Married,2021-09-16,36,6428.91,178.58,263,Clothing,Net Banking,Basic,4134,8,4,,57,0
+CUST0750,35,Male,60547.54,Urban,Master,Married,2023-08-28,8,919.59,114.95,49,Groceries,Net Banking,Free,1602,5,3,8,8,0
+CUST0751,64,Female,82213.17,Suburban,Bachelor,Single,2024-10-03,22,3706.36,168.47,16,Beauty,Net Banking,Free,2256,1,4,16,22,0
+CUST0752,58,Male,28823.59,Urban,Master,Married,2021-08-23,7,1219.33,174.19,145,Sports,UPI,Free,829,0,0,26,3,0
+CUST0753,66,Other,15000.0,Urban,Bachelor,Single,2024-03-01,31,5796.42,186.98,340,Books,Credit Card,Enterprise,855,7,0,9,9,0
+CUST0754,31,Male,58676.99,Urban,High School,Single,2022-03-23,47,8975.56,190.97,250,Books,UPI,Basic,2648,2,2,3,8,0
+CUST0755,32,Male,91010.22,Urban,Master,Married,2023-08-11,13,1558.29,119.87,343,Books,UPI,Enterprise,1858,0,3,21,18,0
+CUST0756,48,Male,,Suburban,Bachelor,Divorced,2024-12-03,26,2115.97,81.38,354,Clothing,Credit Card,Basic,1102,7,4,25,14,0
+CUST0757,18,Male,59193.19,Suburban,High School,Widowed,2022-06-09,24,4635.26,193.14,75,Beauty,Debit Card,Basic,2481,0,1,6,50,0
+CUST0758,20,Female,45167.28,Rural,Master,Married,2023-01-26,12,1422.4,118.53,290,Groceries,Net Banking,Free,1820,7,1,6,33,0
+CUST0759,33,Male,71142.45,Suburban,Bachelor,Single,2021-12-10,,631.31,31.57,282,Home & Garden,Debit Card,Free,4937,0,2,7,41,0
+CUST0760,40,Female,35529.08,Suburban,Bachelor,Single,2024-05-25,44,5970.79,135.7,66,Clothing,Debit Card,Free,2079,8,3,29,18,0
+CUST0761,28,Male,64527.16,Urban,Bachelor,Divorced,2024-05-28,30,3773.5,125.78,125,Clothing,Net Banking,Free,3158,8,1,25,48,0
+CUST0762,29,Male,65109.4,Urban,Master,Married,2021-08-23,36,6524.74,181.24,319,Books,Credit Card,Basic,2440,8,2,23,51,0
+CUST0763,27,Female,,Suburban,Master,Married,2021-12-02,47,6465.96,137.57,87,,Credit Card,Free,3684,2,2,23,55,0
+CUST0764,49,Female,110193.2,Urban,Master,Married,2022-09-30,42,3478.84,82.83,41,Books,UPI,Free,1255,3,3,7,20,0
+CUST0765,33,Male,62848.32,Suburban,High School,Married,2021-08-10,4,775.68,193.92,186,Clothing,Debit Card,Free,2957,4,1,15,33,0
+CUST0766,25,Male,,Urban,Master,Divorced,2024-03-31,12,1971.5,164.29,354,,UPI,Basic,3651,5,1,11,50,0
+CUST0767,55,Male,54488.51,Urban,Master,Single,2021-02-22,27,3603.83,133.48,335,Books,Credit Card,Basic,2239,8,1,14,16,0
+CUST0768,29,Female,19618.48,Urban,Master,Married,2022-10-01,42,3054.51,72.73,266,Books,Credit Card,Premium,1939,3,0,7,17,0
+CUST0769,41,Female,41105.74,Urban,Bachelor,Divorced,2024-03-25,24,2093.69,87.24,271,Books,Credit Card,Free,269,5,1,,16,0
+CUST0770,45,Male,46814.35,Urban,PhD,Single,2024-10-19,34,4780.22,140.59,42,Clothing,Cash on Delivery,Free,4830,0,4,8,1,0
+CUST0771,25,Female,44518.23,Suburban,Master,Married,2023-02-08,46,1516.0,32.96,93,Groceries,Debit Card,Free,4064,1,0,2,50,0
+CUST0772,45,Female,58047.1,Urban,High School,Single,2023-03-24,38,2515.7,66.2,185,Home & Garden,Debit Card,Premium,4979,7,0,21,0,0
+CUST0773,53,Female,38551.6,Suburban,Bachelor,Widowed,2022-02-11,6,891.01,148.5,215,Electronics,Credit Card,Free,3775,3,0,20,42,0
+CUST0774,43,Female,77420.61,Urban,PhD,Single,2021-06-05,37,3936.92,106.4,17,Home & Garden,Credit Card,Basic,1112,9,0,15,56,0
+CUST0775,25,Male,55004.14,Urban,High School,Married,2024-04-27,31,2865.36,92.43,265,Groceries,Debit Card,Basic,648,6,2,14,9,0
+CUST0776,67,Male,54813.99,Urban,Diploma,Single,2024-11-15,2,94.52,47.26,114,Sports,Credit Card,Free,1179,3,4,23,36,1
+CUST0777,45,Male,48442.11,Suburban,Master,Married,2024-07-08,44,4379.44,99.53,292,Books,Debit Card,Free,2142,8,3,3,47,1
+CUST0778,45,Male,58103.81,Urban,Bachelor,Single,2022-05-13,38,6031.53,158.72,292,Home & Garden,Debit Card,Free,16,8,1,19,55,0
+CUST0779,54,Female,71501.97,Suburban,Bachelor,Single,2021-07-28,36,2430.8,67.52,48,Sports,Net Banking,Premium,116,3,0,28,4,0
+CUST0780,58,Female,37657.4,Urban,High School,Married,2024-11-28,,1027.62,20.97,307,Sports,UPI,Basic,1545,7,3,15,55,0
+CUST0781,53,Male,41837.67,Suburban,Diploma,Divorced,2022-09-10,21,2946.95,140.33,97,Groceries,Debit Card,Basic,3151,5,2,9,54,0
+CUST0782,44,Male,48925.48,Urban,Bachelor,Single,2024-11-02,7,1365.51,195.07,95,Groceries,Credit Card,Basic,2693,0,3,10,11,0
+CUST0783,34,Male,28082.58,Suburban,Master,Single,2024-05-14,16,2067.66,129.23,326,Books,UPI,Basic,4089,6,0,25,35,0
+CUST0784,26,Female,38614.84,Suburban,Bachelor,Married,2021-09-05,26,1081.23,41.59,74,Electronics,UPI,Basic,1276,0,4,28,30,0
+CUST0785,50,Male,45475.58,Rural,High School,Married,2024-03-05,32,2487.42,77.73,336,Beauty,Credit Card,Free,3240,2,3,4,54,1
+CUST0786,37,Female,72487.78,Urban,High School,Divorced,2021-03-26,45,7927.9,176.18,68,Clothing,Cash on Delivery,Free,4942,7,0,10,37,0
+CUST0787,30,Male,60251.23,Urban,Bachelor,Single,2022-12-13,16,989.8,61.86,246,Home & Garden,Credit Card,Free,3788,8,0,28,50,0
+CUST0788,45,Male,58871.8,Urban,Diploma,Married,2023-12-28,41,5304.8,129.39,77,Groceries,Credit Card,Basic,371,2,1,12,8,0
+CUST0789,65,Other,72017.96,Suburban,Bachelor,Single,2023-05-28,11,1017.29,92.48,208,Home & Garden,Credit Card,Free,2807,0,1,14,43,0
+CUST0790,46,Other,52252.56,Suburban,Bachelor,Single,2024-09-16,,2698.36,57.41,254,Beauty,Cash on Delivery,Basic,155,0,4,5,25,0
+CUST0791,30,Male,62809.3,Suburban,Bachelor,Married,2023-01-29,45,7488.6,166.41,221,Beauty,Debit Card,Free,2661,6,1,15,14,0
+CUST0792,63,Female,52935.56,Urban,Bachelor,Married,2021-05-22,26,3996.45,153.71,262,Books,Net Banking,Enterprise,464,4,4,14,15,0
+CUST0793,52,Female,,Urban,Bachelor,Married,2023-11-03,47,6537.06,139.09,331,Sports,Credit Card,Free,4878,0,2,10,12,0
+CUST0794,23,Female,43344.83,Urban,PhD,Single,2024-08-19,7,437.78,62.54,344,Books,Debit Card,Free,4899,5,2,19,24,0
+CUST0795,35,Male,15000.0,Rural,Bachelor,Married,2022-11-30,,827.51,37.61,259,Clothing,Debit Card,Enterprise,4315,5,1,1,29,0
+CUST0796,68,Female,52314.42,Suburban,Bachelor,Married,2021-01-26,41,5072.06,123.71,308,Electronics,Net Banking,Basic,1773,3,2,,52,0
+CUST0797,22,Female,83454.96,Rural,High School,Widowed,2023-05-11,48,5743.78,119.66,74,Home & Garden,Credit Card,Enterprise,116,6,3,27,55,0
+CUST0798,64,Female,73524.31,Urban,Diploma,Single,2023-10-01,28,1509.46,53.91,125,Clothing,Credit Card,Free,2103,6,3,29,6,0
+CUST0799,42,Male,74307.95,Suburban,High School,Single,2021-08-05,49,1476.1,30.12,188,Electronics,Credit Card,Free,1374,8,3,1,56,0
+CUST0800,19,Male,79722.61,Suburban,High School,Married,2023-06-07,19,656.02,34.53,254,Home & Garden,Net Banking,Basic,3203,0,2,,54,0
+CUST0801,27,Male,56773.15,Urban,Master,Married,2023-01-12,,2980.48,198.7,321,Clothing,Debit Card,Premium,4403,4,3,15,51,0
+CUST0802,47,Female,58946.31,Suburban,Bachelor,Single,2024-07-25,16,2576.72,161.04,308,Groceries,Debit Card,Free,3546,9,4,18,3,1
+CUST0803,67,Male,42646.96,Rural,Bachelor,Divorced,2023-07-31,15,2789.37,185.96,235,Home & Garden,Debit Card,Enterprise,3977,2,0,1,42,0
+CUST0804,62,Female,48678.54,Rural,Bachelor,Single,2024-12-19,18,991.98,55.11,250,Clothing,Cash on Delivery,Basic,4317,6,1,16,39,0
+CUST0805,22,Other,67315.42,Suburban,Master,Divorced,2021-11-10,7,1350.32,192.9,332,Beauty,Net Banking,Premium,1196,3,4,13,37,0
+CUST0806,50,Male,,Urban,High School,Single,2023-06-11,37,1690.08,45.68,345,Electronics,UPI,Free,3411,3,3,23,56,1
+CUST0807,18,Female,52211.07,Urban,Master,Married,2021-12-27,37,4130.48,111.63,72,Clothing,Credit Card,Free,796,0,0,27,29,0
+CUST0808,35,Male,45996.21,Rural,Bachelor,Divorced,2023-12-05,28,4741.67,169.35,235,Groceries,Credit Card,Enterprise,3892,0,1,15,9,0
+CUST0809,49,Female,55010.56,Urban,Bachelor,Single,2024-08-25,40,3318.58,82.96,324,Books,Cash on Delivery,Enterprise,150,9,4,4,29,1
+CUST0810,64,Male,67024.13,Suburban,Bachelor,Widowed,2022-07-08,35,3376.42,96.47,156,Home & Garden,Debit Card,Basic,3249,1,1,9,38,0
+CUST0811,66,Female,26122.9,Suburban,Bachelor,Married,2024-06-15,25,1076.83,43.07,115,Home & Garden,Credit Card,Free,111,1,2,16,6,0
+CUST0812,28,Female,,Suburban,Master,Divorced,2024-01-08,30,1263.78,42.13,313,Home & Garden,Debit Card,Free,682,0,3,,35,1
+CUST0813,38,Female,,Rural,Bachelor,Married,2023-09-18,43,5655.46,131.52,228,Groceries,Cash on Delivery,Basic,1161,7,4,15,34,0
+CUST0814,43,Female,30585.75,Urban,Bachelor,Single,2023-08-11,11,1557.55,141.6,322,Electronics,Debit Card,Free,2379,5,4,8,23,1
+CUST0815,42,Female,44837.2,Urban,Bachelor,Single,2023-06-12,16,2558.72,159.92,346,Home & Garden,UPI,Free,4988,5,0,23,38,0
+CUST0816,39,Female,52044.39,Urban,Diploma,Single,2024-04-28,14,1682.84,120.2,245,Electronics,Net Banking,Free,160,9,0,3,35,1
+CUST0817,44,Female,45935.03,Urban,Bachelor,Single,2022-07-04,8,1089.89,136.24,306,,Debit Card,Premium,1425,9,0,23,44,0
+CUST0818,66,Female,84049.35,Urban,Diploma,Single,2022-10-23,38,852.46,22.43,14,Beauty,Credit Card,Free,3661,8,1,28,19,0
+CUST0819,30,Male,61534.9,Urban,Bachelor,Single,2022-05-18,41,2016.82,49.19,16,Beauty,Cash on Delivery,Basic,277,4,3,27,48,0
+CUST0820,50,Female,,Suburban,High School,Married,2021-06-27,47,9272.38,197.28,42,Electronics,Cash on Delivery,Basic,3391,3,1,28,31,0
+CUST0821,51,Female,,Rural,High School,Married,2022-07-26,,370.47,33.68,110,Electronics,Net Banking,Basic,1556,5,3,25,58,0
+CUST0822,58,Female,32223.34,Urban,Bachelor,Single,2023-07-13,31,4407.64,142.18,278,Beauty,UPI,Basic,4592,7,4,15,38,0
+CUST0823,52,Male,75782.24,Urban,High School,Single,2022-05-15,24,1240.68,51.7,324,Home & Garden,Credit Card,Free,1915,0,1,22,48,0
+CUST0824,18,Female,53484.71,Rural,High School,Married,2023-08-10,38,5662.36,149.01,19,Sports,Cash on Delivery,Basic,4750,6,1,26,25,0
+CUST0825,38,Male,68409.61,Urban,Diploma,Single,2024-03-13,17,2500.33,147.08,66,Sports,Credit Card,Premium,3107,7,1,10,25,0
+CUST0826,65,Female,33562.86,Urban,Master,Single,2024-06-03,14,870.18,62.16,167,Groceries,Net Banking,Basic,302,8,2,6,35,0
+CUST0827,23,Male,23924.82,Urban,Master,Single,2024-09-30,31,2124.56,68.53,73,Books,Cash on Delivery,Enterprise,4533,7,3,16,42,0
+CUST0828,45,Female,71357.79,Suburban,High School,Divorced,2023-02-16,5,689.29,137.86,310,Beauty,UPI,Premium,2773,6,3,21,34,0
+CUST0829,34,Other,,Urban,High School,Divorced,2022-11-20,43,3879.27,90.22,112,Beauty,Net Banking,Premium,4281,2,1,12,42,0
+CUST0830,22,Male,36958.97,Rural,High School,Married,2021-02-28,42,2310.78,55.02,274,Groceries,Net Banking,Free,3245,1,2,3,34,1
+CUST0831,48,Other,37606.74,Urban,Master,Married,2023-10-10,34,5157.88,151.7,85,Sports,Credit Card,Basic,4768,2,1,13,11,0
+CUST0832,22,Male,77508.7,Suburban,Diploma,Married,2022-10-28,33,1575.64,47.75,139,Clothing,UPI,Basic,1000,3,3,9,32,0
+CUST0833,55,Female,31211.76,Urban,Bachelor,Married,2022-01-08,37,6438.59,174.02,39,Home & Garden,Credit Card,Free,3834,3,4,9,35,0
+CUST0834,20,Female,87853.46,Urban,High School,Married,2023-09-26,4,450.56,112.64,105,Home & Garden,Debit Card,Basic,4006,5,2,9,13,0
+CUST0835,40,Female,36987.59,Suburban,Bachelor,Married,2022-03-11,17,663.44,39.03,324,,Credit Card,Free,4778,6,2,26,32,0
+CUST0836,54,Female,67767.84,Suburban,Bachelor,Single,2022-12-28,15,2174.0,144.93,281,Clothing,Debit Card,Basic,1718,3,1,11,45,0
+CUST0837,54,Female,48427.63,Suburban,Bachelor,Single,2022-06-14,7,794.15,113.45,123,Sports,Net Banking,Basic,3830,9,4,1,44,0
+CUST0838,27,Male,67063.75,Suburban,Bachelor,Married,2022-11-29,24,1767.61,73.65,218,Groceries,Cash on Delivery,Basic,3181,5,3,25,44,0
+CUST0839,27,Male,44117.72,Rural,Master,Divorced,2022-07-27,31,2977.77,96.06,61,Clothing,Debit Card,Enterprise,2882,8,0,22,23,0
+CUST0840,36,Female,51744.14,Suburban,High School,Married,2024-05-05,25,1842.52,73.7,100,,Debit Card,Free,998,5,3,8,14,0
+CUST0841,34,Female,55818.38,Suburban,High School,Divorced,2024-12-07,21,1414.24,67.34,307,Books,Debit Card,Free,284,2,3,28,30,1
+CUST0842,38,Female,34956.25,Urban,Diploma,Widowed,2022-07-20,30,1483.49,49.45,354,Electronics,Cash on Delivery,Free,420,0,4,4,16,1
+CUST0843,31,Female,69816.49,Urban,High School,Single,2024-02-13,42,3582.52,85.3,204,Home & Garden,Debit Card,Premium,2160,9,2,7,11,0
+CUST0844,26,Male,44735.73,Urban,High School,Married,2021-01-21,9,586.6,65.18,258,Sports,UPI,Basic,3065,9,3,20,21,0
+CUST0845,63,Female,50428.0,Suburban,High School,Married,2023-11-25,11,1573.2,143.02,5,Home & Garden,Cash on Delivery,Basic,2275,4,2,13,22,0
+CUST0846,18,Male,35113.01,Urban,High School,Widowed,2022-01-27,27,3863.64,143.1,197,Sports,Debit Card,Free,1494,9,4,6,25,0
+CUST0847,68,Female,,Urban,Bachelor,Widowed,2021-06-25,5,551.66,110.33,180,Electronics,Cash on Delivery,Basic,3884,9,4,6,13,0
+CUST0848,62,Male,51179.44,Rural,Master,Married,2022-05-10,19,3040.57,160.03,342,Home & Garden,Cash on Delivery,Free,4623,2,1,8,11,0
+CUST0849,30,Male,103252.31,Rural,Bachelor,Single,2023-04-13,4,685.76,171.44,133,Electronics,Cash on Delivery,Premium,2543,7,0,2,49,0
+CUST0850,21,Male,70692.09,Rural,Bachelor,Married,2023-09-28,22,2735.88,124.36,324,Sports,Credit Card,Premium,4126,9,4,13,3,1
+CUST0851,18,Male,54614.79,Urban,Master,Single,2024-02-12,8,1051.27,131.41,253,Clothing,Debit Card,Premium,4257,0,4,16,58,0
+CUST0852,66,Female,49742.18,Suburban,Bachelor,Married,2022-05-08,28,1985.74,70.92,265,Books,Net Banking,Premium,1841,1,2,,45,0
+CUST0853,57,Male,55449.32,Urban,PhD,Divorced,2024-11-15,,2716.15,181.08,93,Home & Garden,Debit Card,Basic,4800,2,4,11,50,0
+CUST0854,49,Male,65942.38,Urban,PhD,Married,2023-09-03,45,1096.07,24.36,150,Electronics,UPI,Premium,721,2,3,21,12,0
+CUST0855,51,Male,31383.74,Urban,High School,Married,2024-08-15,21,1737.72,82.75,138,Beauty,Credit Card,Basic,1401,7,1,13,56,0
+CUST0856,45,Male,77286.43,Urban,Master,Married,2024-12-28,7,1049.47,149.92,208,Home & Garden,Credit Card,Basic,445,4,1,25,54,0
+CUST0857,48,Male,69307.63,Urban,Bachelor,Married,2023-10-03,19,653.91,34.42,125,Home & Garden,Debit Card,Free,2791,7,3,25,17,0
+CUST0858,25,Male,69363.71,Suburban,Diploma,Single,2023-07-07,13,688.62,52.97,234,Home & Garden,UPI,Free,4522,5,4,27,42,1
+CUST0859,56,Female,63769.51,Urban,Bachelor,Married,2021-02-05,38,4790.71,126.07,61,Groceries,Debit Card,Basic,3767,1,0,12,27,0
+CUST0860,43,Female,55392.33,Suburban,Diploma,Divorced,2021-07-10,36,4348.76,120.8,307,,UPI,Basic,2551,3,4,,37,0
+CUST0861,51,Female,68457.22,Suburban,Master,Divorced,2022-08-26,49,7497.35,153.01,266,Electronics,Debit Card,Free,1967,8,1,8,40,0
+CUST0862,20,Male,66836.28,Urban,High School,Single,2022-03-30,33,5486.92,166.27,134,Home & Garden,UPI,Premium,3888,3,0,18,43,0
+CUST0863,67,Male,47919.19,Urban,Bachelor,Divorced,2023-04-09,10,431.44,43.14,318,Clothing,UPI,Free,4816,4,2,25,18,0
+CUST0864,29,Female,43527.96,Urban,Diploma,Married,2024-11-17,39,909.03,23.31,113,Home & Garden,Debit Card,Free,2731,4,2,1,45,0
+CUST0865,18,Female,57037.13,Suburban,PhD,Single,2022-05-14,32,4612.32,144.14,191,Groceries,Debit Card,Premium,2629,9,4,10,46,0
+CUST0866,61,Male,85980.4,Urban,High School,Single,2022-09-20,30,2227.52,74.25,187,Sports,Credit Card,Basic,1964,7,4,16,42,0
+CUST0867,22,Male,30217.86,Urban,Master,Single,2024-09-21,43,5705.12,132.68,319,Groceries,Debit Card,Premium,1057,5,0,1,37,0
+CUST0868,47,Male,25649.49,Urban,Bachelor,Divorced,2024-04-06,33,1554.23,47.1,89,Clothing,UPI,Basic,4831,9,0,18,45,0
+CUST0869,47,Male,58295.22,Suburban,High School,Married,2023-01-26,49,5116.93,104.43,187,Home & Garden,Debit Card,Enterprise,757,6,4,6,2,0
+CUST0870,34,Male,56017.75,Rural,Bachelor,Married,2023-08-28,,664.78,110.8,307,Electronics,Debit Card,Basic,1795,5,1,17,18,0
+CUST0871,65,Female,58466.83,Urban,High School,Single,2024-02-08,48,6015.07,125.31,132,Books,UPI,Free,1643,4,2,12,19,0
+CUST0872,64,Female,59879.06,Suburban,Master,Married,2023-12-24,22,2472.15,112.37,360,Beauty,Credit Card,Free,4849,4,0,4,24,1
+CUST0873,40,Female,50535.95,Suburban,Bachelor,Single,2022-12-06,45,4915.1,109.22,123,Home & Garden,Cash on Delivery,Free,23,2,1,17,10,0
+CUST0874,32,Female,84797.27,Rural,Master,Married,2023-05-22,6,479.35,79.89,48,Clothing,Credit Card,Enterprise,1239,6,4,22,55,0
+CUST0875,54,Female,22981.92,Suburban,High School,Married,2024-02-02,24,787.5,32.81,288,Electronics,Cash on Delivery,Free,4150,9,3,25,16,1
+CUST0876,38,Female,38430.06,Suburban,Bachelor,Single,2022-11-09,2,72.23,36.12,179,Groceries,Debit Card,Free,3097,4,0,,59,0
+CUST0877,31,Female,52934.9,Suburban,High School,Divorced,2022-12-22,37,3628.96,98.08,180,Sports,Debit Card,Free,1304,6,3,23,58,0
+CUST0878,19,Male,22136.22,Rural,High School,Single,2024-12-10,19,1596.81,84.04,99,Sports,Credit Card,Premium,2542,1,1,28,48,0
+CUST0879,28,Male,51482.91,Urban,High School,Married,2023-07-19,33,3725.84,112.9,330,Books,Credit Card,Free,3712,8,2,15,54,0
+CUST0880,68,Male,88229.4,Urban,High School,Married,2022-07-09,48,3593.8,74.87,34,Home & Garden,Credit Card,Enterprise,3955,7,1,14,34,0
+CUST0881,56,Female,55417.73,Urban,Bachelor,Married,2022-09-20,43,6184.42,143.82,70,Groceries,Credit Card,Free,4529,4,2,7,13,0
+CUST0882,55,Female,59614.02,Suburban,Bachelor,Single,2022-05-30,43,7547.01,175.51,171,Books,UPI,Free,4303,1,1,25,58,0
+CUST0883,51,Male,29796.7,Suburban,Bachelor,Single,2022-04-18,29,2140.07,73.8,272,Beauty,Debit Card,Free,4228,5,0,14,38,0
+CUST0884,55,Female,42672.77,Urban,Bachelor,Divorced,2021-09-05,16,875.79,54.74,59,Beauty,Net Banking,Premium,1305,7,0,24,56,0
+CUST0885,67,Male,47496.07,Suburban,PhD,Single,2022-01-30,9,368.21,40.91,181,Books,Credit Card,Premium,4464,6,3,0,18,0
+CUST0886,51,Female,48645.7,Urban,Diploma,Divorced,2022-10-09,34,4451.47,130.93,19,Clothing,Cash on Delivery,Free,3174,7,1,27,2,0
+CUST0887,35,Male,80632.88,Urban,Bachelor,Widowed,2021-09-02,19,1897.99,99.89,226,Sports,Debit Card,Free,3628,3,1,16,33,0
+CUST0888,47,Male,66153.82,Rural,Bachelor,Single,2024-01-03,17,915.33,53.84,95,Groceries,Credit Card,Premium,781,2,3,29,57,0
+CUST0889,32,Female,32770.84,Urban,High School,Single,2024-11-14,44,6052.84,137.56,297,Home & Garden,Debit Card,Free,566,6,4,14,48,1
+CUST0890,44,Male,59930.1,Urban,Diploma,Married,2022-01-15,43,2009.26,46.73,81,Electronics,Credit Card,Free,4622,1,1,13,40,0
+CUST0891,68,Male,64964.43,Suburban,High School,Widowed,2022-01-28,26,3114.13,119.77,175,Home & Garden,Credit Card,Free,4132,4,1,13,21,0
+CUST0892,51,Male,77802.98,Suburban,Bachelor,Divorced,2022-03-20,48,5514.56,114.89,222,Home & Garden,Debit Card,Free,4273,6,1,9,37,0
+CUST0893,69,Female,86610.81,Urban,Bachelor,Married,2023-09-19,35,5325.64,152.16,103,Groceries,UPI,Free,638,0,4,1,55,0
+CUST0894,55,Female,34698.12,Suburban,Bachelor,Married,2022-07-21,22,658.23,29.92,54,Sports,Cash on Delivery,Free,3700,3,0,26,26,0
+CUST0895,50,Male,38782.85,Suburban,High School,Single,2024-04-22,31,5574.33,179.82,183,,Debit Card,Free,4167,1,3,5,20,0
+CUST0896,41,Female,29848.44,Urban,Master,Widowed,2023-12-11,9,1318.85,146.54,351,,Cash on Delivery,Premium,2399,5,4,29,40,0
+CUST0897,32,Female,50319.6,Urban,High School,Widowed,2024-05-07,10,589.03,58.9,318,Books,Cash on Delivery,Free,2670,0,2,16,30,0
+CUST0898,47,Male,64327.17,Suburban,Bachelor,Single,2022-08-03,37,1961.48,53.01,355,Groceries,Net Banking,Premium,1172,6,2,,26,0
+CUST0899,59,Male,74746.69,Urban,High School,Single,2021-07-25,5,488.49,97.7,349,Clothing,Debit Card,Free,1720,2,4,4,36,1
+CUST0900,68,Male,53480.98,Rural,High School,Single,2022-02-02,40,6686.47,167.16,321,Home & Garden,Credit Card,Basic,104,0,4,14,1,1
+CUST0901,34,Male,48603.05,Suburban,Diploma,Single,2022-08-30,46,7899.63,171.73,68,Sports,Credit Card,Free,1682,7,0,14,53,0
+CUST0902,22,Female,58035.16,Rural,High School,Divorced,2022-04-11,33,3751.51,113.68,28,Beauty,UPI,Premium,4316,6,2,19,46,0
+CUST0903,46,Male,38297.14,Urban,Master,Married,2023-01-10,35,6123.11,174.95,274,Electronics,Debit Card,Free,1849,1,3,10,8,1
+CUST0904,21,Female,96790.77,Rural,Bachelor,Single,2022-01-03,36,755.28,20.98,282,Beauty,Credit Card,Premium,862,6,1,,18,0
+CUST0905,27,Female,22846.78,Urban,High School,Single,2022-09-12,16,421.3,26.33,360,Home & Garden,Debit Card,Free,3445,2,1,27,41,0
+CUST0906,34,Male,58694.81,Urban,Diploma,Widowed,2021-01-29,39,7180.99,184.13,311,Groceries,Credit Card,Free,2565,8,0,,35,1
+CUST0907,27,Female,95472.12,Urban,High School,Married,2024-12-21,39,6222.83,159.56,119,Beauty,UPI,Enterprise,298,7,0,10,9,0
+CUST0908,34,Male,55136.0,Urban,PhD,Married,2023-12-30,11,1112.4,101.13,134,Clothing,Credit Card,Basic,2908,4,2,10,58,0
+CUST0909,37,Other,51199.22,Suburban,High School,Single,2021-09-17,20,3113.0,155.65,129,Groceries,UPI,Free,4137,6,3,5,39,0
+CUST0910,41,Female,47851.09,Urban,PhD,Widowed,2022-07-16,39,7488.59,192.02,8,Home & Garden,Net Banking,Enterprise,770,2,3,22,53,0
+CUST0911,22,Female,51392.17,Urban,High School,Divorced,2021-04-04,18,2861.57,158.98,51,Beauty,Credit Card,Free,2539,0,4,7,44,0
+CUST0912,51,Female,82456.97,Suburban,Bachelor,Single,2021-04-22,2,343.25,171.62,341,Books,Debit Card,Free,1462,0,0,1,38,1
+CUST0913,23,Male,15000.0,Urban,Master,Single,2024-02-08,17,2667.46,156.91,281,Electronics,Net Banking,Enterprise,3854,1,1,14,6,0
+CUST0914,19,Female,85668.67,Suburban,Diploma,Single,2022-08-22,,905.0,50.28,175,Beauty,Credit Card,Free,3118,7,1,22,3,0
+CUST0915,30,Female,26520.86,Urban,Diploma,Single,2024-11-29,46,7821.99,170.04,183,Books,Credit Card,Premium,2132,0,2,21,14,0
+CUST0916,60,Female,49666.95,Suburban,Master,Married,2021-09-16,5,275.6,55.12,192,Books,Debit Card,Free,1709,4,1,8,11,0
+CUST0917,60,Female,46415.11,Suburban,PhD,Divorced,2024-07-30,15,2710.05,180.67,249,Beauty,UPI,Premium,990,8,3,14,47,0
+CUST0918,65,Female,66771.07,Urban,High School,Married,2023-10-03,7,717.9,102.56,235,Sports,UPI,Basic,710,8,3,7,5,0
+CUST0919,28,Male,23037.51,Urban,Bachelor,Divorced,2021-07-30,,6667.22,141.86,83,Beauty,Credit Card,Enterprise,4304,1,0,29,59,0
+CUST0920,68,Male,64243.45,Urban,Bachelor,Married,2021-01-26,17,1861.56,109.5,93,Home & Garden,Debit Card,Basic,38,6,2,15,8,0
+CUST0921,64,Female,95486.19,Suburban,Bachelor,Married,2024-03-21,,1735.16,36.92,312,Books,Credit Card,Free,1275,0,1,26,34,0
+CUST0922,40,Male,27736.52,Urban,Bachelor,Married,2022-08-06,42,3037.86,72.33,268,Electronics,Net Banking,Basic,4857,2,0,13,7,0
+CUST0923,33,Female,58794.12,Urban,Bachelor,Single,2023-08-20,38,7488.73,197.07,120,Home & Garden,Debit Card,Free,1436,5,4,14,6,0
+CUST0924,48,Female,41760.36,Urban,High School,Married,2023-09-08,48,9260.58,192.93,71,Clothing,Net Banking,Premium,2993,8,4,19,3,0
+CUST0925,28,Male,63517.74,Urban,Master,Married,2023-06-22,48,3729.01,77.69,17,Groceries,Debit Card,Premium,1469,9,1,29,57,0
+CUST0926,33,Male,55382.96,Urban,High School,Single,2022-11-29,11,2192.67,199.33,253,Beauty,UPI,Basic,2099,1,1,12,12,0
+CUST0927,25,Female,42170.26,Suburban,Bachelor,Married,2022-01-13,44,7576.77,172.2,122,Sports,Debit Card,Premium,373,6,1,8,18,0
+CUST0928,21,Male,64757.45,Urban,Bachelor,Married,2021-04-16,9,1169.75,129.97,10,Electronics,UPI,Free,4251,3,3,0,6,0
+CUST0929,57,Female,91086.96,Urban,Master,Widowed,2022-06-02,6,163.33,27.22,287,Sports,Debit Card,Basic,4025,1,1,26,9,0
+CUST0930,21,Male,51181.92,Suburban,Master,Married,2023-09-06,45,8201.72,182.26,316,Sports,Net Banking,Free,1113,2,4,5,24,1
+CUST0931,42,Female,69395.16,Suburban,Bachelor,Divorced,2021-08-22,0,0.0,0.0,326,Sports,Debit Card,Basic,2726,5,1,7,43,1
+CUST0932,20,Male,29134.54,Urban,High School,Married,2021-05-14,48,8463.63,176.33,273,Beauty,Debit Card,Free,2398,9,2,26,57,0
+CUST0933,49,Female,35871.27,Urban,Bachelor,Married,2023-04-01,35,5956.9,170.2,306,Electronics,Debit Card,Premium,3234,8,4,26,34,0
+CUST0934,20,Male,64448.13,Urban,High School,Married,2023-10-05,20,3398.82,169.94,293,Electronics,Net Banking,Free,1265,7,2,19,57,0
+CUST0935,44,Female,84682.32,Rural,Bachelor,Divorced,2021-06-01,36,5244.17,145.67,210,Books,UPI,Basic,3123,9,4,17,24,0
+CUST0936,46,Male,62112.27,Urban,Bachelor,Married,2024-03-27,23,1666.46,72.45,218,Sports,Debit Card,Free,653,8,0,26,28,0
+CUST0937,49,Female,48738.84,Rural,High School,Married,2024-07-13,,1932.21,80.51,241,Books,UPI,Premium,4158,3,4,17,55,0
+CUST0938,67,Female,54985.83,Suburban,Bachelor,Married,2024-11-06,6,453.15,75.52,200,Books,UPI,Free,508,3,4,25,11,0
+CUST0939,68,Male,29991.85,Suburban,Diploma,Married,2021-04-20,41,967.94,23.61,216,Groceries,Cash on Delivery,Basic,2339,8,2,16,50,0
+CUST0940,36,Male,67090.31,Urban,Diploma,Single,2021-11-07,16,1997.8,124.86,205,Beauty,Net Banking,Free,3162,7,2,20,46,0
+CUST0941,38,Male,72646.66,Urban,Bachelor,Single,2021-11-02,28,4082.12,145.79,216,Beauty,UPI,Premium,1687,1,4,15,39,0
+CUST0942,22,Female,45958.19,Urban,High School,Single,2024-02-27,29,5037.18,173.7,80,Home & Garden,Debit Card,Free,1388,7,4,12,11,0
+CUST0943,35,Female,45599.16,Urban,High School,Divorced,2022-09-15,6,271.38,45.23,267,Books,Net Banking,Premium,2197,0,3,21,51,0
+CUST0944,45,Female,60317.56,Suburban,Bachelor,Single,2021-06-24,32,3774.49,117.95,35,Beauty,UPI,Free,3911,8,0,3,5,0
+CUST0945,59,Male,,Rural,Diploma,Single,2022-05-24,6,128.65,21.44,289,Sports,Cash on Delivery,Premium,2928,8,0,3,59,0
+CUST0946,39,Male,53677.35,Suburban,High School,Married,2021-08-31,23,853.69,37.12,18,Clothing,Credit Card,Free,4799,7,1,20,9,0
+CUST0947,38,Female,96994.44,Suburban,Master,Single,2024-02-17,10,297.58,29.76,165,Sports,Credit Card,Free,515,4,4,13,1,0
+CUST0948,23,Female,50059.49,Urban,High School,Married,2023-05-03,8,1204.69,150.59,13,Electronics,Credit Card,Basic,3658,4,4,4,55,0
+CUST0949,18,Other,47833.2,Urban,Diploma,Single,2024-05-26,11,380.5,34.59,202,Beauty,UPI,Free,1833,2,4,15,44,1
+CUST0950,22,Male,42049.16,Urban,Bachelor,Widowed,2024-05-05,34,5064.69,148.96,229,Beauty,Cash on Delivery,Free,29,4,4,13,24,1
+CUST0951,58,Female,69883.84,Suburban,Master,Divorced,2024-06-20,3,194.8,64.93,346,Home & Garden,Credit Card,Enterprise,3214,3,0,29,6,1
+CUST0952,29,Male,51375.52,Rural,Bachelor,Divorced,2022-04-08,35,6229.59,177.99,1,Books,UPI,Enterprise,325,0,2,13,39,0
+CUST0953,43,Male,42012.54,Suburban,Bachelor,Married,2023-12-07,27,4491.91,166.37,319,Clothing,UPI,Premium,3766,8,3,13,22,0
+CUST0954,63,Female,81426.08,Urban,High School,Married,2023-02-19,12,2308.91,192.41,217,Beauty,UPI,Free,4111,9,2,24,47,0
+CUST0955,51,Female,83392.06,Urban,High School,Single,2023-07-12,22,3939.7,179.08,34,Home & Garden,Debit Card,Free,110,3,2,23,10,0
+CUST0956,66,Other,42991.53,Suburban,Diploma,Single,2023-06-26,18,3383.99,188.0,359,Home & Garden,Net Banking,Basic,106,2,0,24,57,0
+CUST0957,31,Male,17669.2,Urban,Diploma,Single,2022-09-01,41,7157.52,174.57,266,Clothing,Credit Card,Free,2426,5,3,28,35,1
+CUST0958,43,Male,75150.27,Suburban,PhD,Married,2024-04-20,36,5213.11,144.81,128,,Net Banking,Enterprise,4378,0,4,13,48,0
+CUST0959,62,Female,41307.4,Suburban,Bachelor,Married,2023-05-29,38,1924.57,50.65,212,Sports,Credit Card,Free,4364,4,0,18,47,0
+CUST0960,44,Female,70812.51,Suburban,Master,Married,2022-09-18,23,1584.87,68.91,263,Sports,Debit Card,Enterprise,2531,6,0,29,50,0
+CUST0961,26,Male,15597.92,Urban,High School,Single,2024-03-10,15,874.36,58.29,312,Groceries,Net Banking,Basic,3144,1,3,2,22,1
+CUST0962,43,Male,72851.95,Urban,Bachelor,Married,2024-06-25,32,4116.65,128.65,80,,Credit Card,Premium,4693,9,1,16,58,0
+CUST0963,64,Male,30776.56,Urban,Bachelor,Married,2021-05-04,11,1217.17,110.65,165,Books,Credit Card,Free,798,8,0,13,42,0
+CUST0964,39,Female,69615.28,Urban,Bachelor,Married,2024-06-02,33,5810.46,176.07,252,Sports,UPI,Premium,2437,5,2,9,6,0
+CUST0965,64,Male,55285.46,Urban,Bachelor,Married,2021-07-23,6,1148.89,191.48,12,Clothing,Debit Card,Free,2011,1,2,12,26,0
+CUST0966,47,Male,35921.21,Suburban,High School,Single,2022-03-02,10,928.75,92.88,304,Groceries,Debit Card,Basic,425,7,4,21,12,0
+CUST0967,60,Male,46859.27,Suburban,Bachelor,Divorced,2024-07-05,30,3334.29,111.14,212,Books,Credit Card,Premium,3044,7,0,3,50,0
+CUST0968,65,Male,68726.37,Urban,Master,Married,2022-03-09,28,5456.44,194.87,282,Sports,Credit Card,Free,3288,0,4,10,16,1
+CUST0969,34,Male,57117.89,Urban,Bachelor,Single,2022-06-26,12,836.68,69.72,112,Groceries,Debit Card,Basic,2914,0,0,14,31,0
+CUST0970,43,Female,66688.26,Urban,High School,Single,2024-09-14,30,4878.91,162.63,211,,Credit Card,Basic,1239,0,3,14,25,0
+CUST0971,53,Male,94528.81,Urban,High School,Married,2021-06-16,1,60.54,60.54,239,Sports,Cash on Delivery,Free,3391,3,0,29,56,1
+CUST0972,18,Female,23715.17,Suburban,High School,Divorced,2021-11-18,38,5421.19,142.66,268,Electronics,Credit Card,Basic,4213,3,1,,59,0
+CUST0973,25,Male,87344.25,Urban,Bachelor,Married,2022-05-07,14,919.11,65.65,298,Beauty,Debit Card,Free,3997,7,2,1,21,1
+CUST0974,66,Female,,Urban,Bachelor,Single,2021-12-22,10,1790.72,179.07,317,Clothing,Credit Card,Free,3006,0,3,10,12,1
+CUST0975,52,Female,37024.32,Urban,Bachelor,Divorced,2024-02-05,33,3995.18,121.07,58,Home & Garden,Credit Card,Basic,3039,9,2,1,11,0
+CUST0976,69,Female,28393.73,Rural,Master,Married,2021-06-03,38,2031.79,53.47,34,Home & Garden,UPI,Basic,598,2,4,22,6,0
+CUST0977,32,Female,51217.59,Suburban,Bachelor,Married,2021-11-17,3,181.16,60.39,263,Clothing,UPI,Free,2087,0,3,,0,1
+CUST0978,64,Male,73433.0,Urban,Master,Married,2021-01-06,10,1088.93,108.89,35,Home & Garden,Credit Card,Premium,1184,8,1,4,32,0
+CUST0979,39,Male,52449.02,Suburban,High School,Single,2023-04-17,28,5406.47,193.09,271,Books,Credit Card,Premium,2750,9,2,12,51,0
+CUST0980,31,Female,85223.1,Suburban,Bachelor,Married,2023-07-12,1,158.54,158.54,227,Clothing,Credit Card,Basic,2584,8,0,0,54,1
+CUST0981,43,Other,25976.49,Rural,Master,Married,2024-11-12,15,1618.44,107.9,25,Electronics,Net Banking,Basic,4759,6,0,6,13,0
+CUST0982,45,Female,54758.22,Urban,High School,Widowed,2024-05-01,38,3070.0,80.79,234,Clothing,UPI,Free,3513,7,0,6,58,0
+CUST0983,40,Female,29952.13,Rural,High School,Married,2023-08-21,12,1426.42,118.87,59,Sports,Credit Card,Premium,4745,0,3,9,46,0
+CUST0984,31,Female,,Rural,PhD,Married,2022-08-20,36,5569.38,154.71,251,Sports,Debit Card,Basic,4054,4,1,5,42,0
+CUST0985,41,Male,72737.75,Rural,Bachelor,Married,2021-03-08,16,2577.71,161.11,335,Groceries,UPI,Free,4383,1,1,19,55,0
+CUST0986,19,Male,46584.76,Suburban,Master,Divorced,2022-04-20,20,1568.59,78.43,86,Home & Garden,Net Banking,Basic,3936,0,1,11,57,0
+CUST0987,62,Female,15000.0,Suburban,High School,Divorced,2022-08-14,43,6441.77,149.81,251,Beauty,Cash on Delivery,Free,1699,2,2,12,40,0
+CUST0988,43,Female,58978.96,Urban,Master,Married,2024-12-18,18,2491.24,138.4,180,Home & Garden,Debit Card,Free,4507,6,3,23,16,0
+CUST0989,31,Male,63734.77,Suburban,Bachelor,Married,2022-08-03,6,1155.84,192.64,207,Books,Credit Card,Basic,2575,0,0,27,3,0
+CUST0990,68,Female,63085.9,Suburban,High School,Married,2024-12-10,37,6941.06,187.6,344,,Credit Card,Basic,135,1,2,10,51,0
+CUST0991,24,Male,79715.64,Suburban,Bachelor,Married,2023-07-19,7,1134.62,162.09,149,Beauty,Net Banking,Basic,2025,1,1,17,50,0
+CUST0992,20,Female,33578.93,Urban,High School,Single,2021-05-26,,1802.53,150.21,71,Beauty,Cash on Delivery,Basic,3535,3,0,1,38,0
+CUST0993,64,Male,68604.32,Suburban,Bachelor,Married,2024-11-08,36,2495.79,69.33,121,Home & Garden,Debit Card,Enterprise,4854,2,3,15,0,0
+CUST0994,40,Male,78850.15,Suburban,High School,Single,2022-04-24,1,172.27,172.27,253,Beauty,Debit Card,Basic,2890,2,4,1,40,1
+CUST0995,63,Female,19428.25,Urban,High School,Divorced,2022-06-26,40,3878.04,96.95,93,Beauty,Debit Card,Basic,2757,9,1,18,44,0
+CUST0996,60,Male,61393.04,Suburban,Bachelor,Single,2024-07-04,10,690.03,69.0,256,Sports,Debit Card,Free,3773,4,1,5,23,0
+CUST0997,64,Female,44916.4,Suburban,High School,Widowed,2024-04-22,23,2050.43,89.15,254,Electronics,Credit Card,Free,380,2,1,0,33,1
+CUST0998,62,Female,53369.55,Suburban,Diploma,Married,2024-09-16,5,852.34,170.47,352,Clothing,UPI,Free,1528,6,1,10,33,0
+CUST0999,35,Female,61953.53,Urban,High School,Married,2022-02-10,25,1168.85,46.75,288,Home & Garden,Credit Card,Basic,4901,4,0,17,23,0
+CUST1000,55,Male,45255.43,Urban,Bachelor,Married,2023-05-21,6,612.65,102.11,309,Sports,Credit Card,Premium,4571,3,3,9,58,0
